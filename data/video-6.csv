@@ -1,0 +1,7 @@
+game_number,outcome,final_frozen_ms,score_dialog_display_ms,evidence_time_seconds,note
+1,win,208.9,129.6,2;5,Dialog display followed by terminal frozen display
+2,loss,169.1,,9.5,Terminal loss label visible
+3,win,122.7,110.3,12;15.5,Dialog display followed by terminal frozen display
+4,loss,174.5,,18.5,Terminal loss label visible
+5,loss,239.9,,23,Terminal loss label visible
+6,win,,106.3,29.2,Win prompt visible; final frozen value not recorded

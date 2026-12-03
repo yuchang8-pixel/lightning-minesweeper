@@ -1,0 +1,41 @@
+{
+  "run_type": "local pre-publication review",
+  "date": "2026-12-03",
+  "platform": "Windows x64",
+  "node_version": "v24.21.0",
+  "browser": "Microsoft Edge 158.0.4370.45 (headless)",
+  "playwright_version": "1.65.2",
+  "commands": [
+    {
+      "command": "npm test",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run test:prepare",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run test:browser",
+      "exit_code": 0
+    }
+  ],
+  "github_actions_run": false,
+  "checks": [
+    "Original source SHA-256",
+    "Current source SHA-256",
+    "JavaScript syntax",
+    "Exact preserved reasoning/probability block",
+    "All 30 author-reported input values and summary arithmetic",
+    "Separate six-game video records",
+    "39 local Markdown links",
+    "Original 3.1.0 regression tests",
+    "Actual website-engine adapter fixtures",
+    "36 seeded partial-board games",
+    "12 probability-enabled games",
+    "99x99/1960 counter case",
+    "Isolated WindowProxy contexts",
+    "Manual/automatic mixed timing",
+    "400 ms blocking-dialog exclusion"
+  ],
+  "note": "Finite local validation; these checks are separate from the author-reported 30-game performance dataset."
+}

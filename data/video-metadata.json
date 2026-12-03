@@ -1,0 +1,13 @@
+{
+  "file": "demo/expert-6-original.mp4",
+  "sha256": "7fff6d394d69d491cffbde85e62450259030fc399cb1205a58e44004b95e48bc",
+  "bytes": 11611174,
+  "width": 2556,
+  "height": 1144,
+  "fps": 30,
+  "frames": 880,
+  "duration_seconds": 29.333333333333332,
+  "wins": 3,
+  "losses": 3,
+  "review_method": "sampled frames and visible terminal displays; no forensic no-edit certification"
+}

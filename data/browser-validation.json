@@ -1,0 +1,294 @@
+{
+  "engineSha256": "dbac551f08adc6219d5c7152958c66506bef086ebd44f8ff9cad6851a8e05e01",
+  "trials": [
+    {
+      "width": 9,
+      "height": 9,
+      "seed": 1,
+      "clicks": 22,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 6.2999999998137355
+    },
+    {
+      "width": 9,
+      "height": 9,
+      "seed": 2,
+      "clicks": 20,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 4.900000000372529
+    },
+    {
+      "width": 9,
+      "height": 9,
+      "seed": 3,
+      "clicks": 18,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 5.5
+    },
+    {
+      "width": 9,
+      "height": 9,
+      "seed": 4,
+      "clicks": 26,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 6.5
+    },
+    {
+      "width": 9,
+      "height": 9,
+      "seed": 5,
+      "clicks": 23,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 5.7000000001862645
+    },
+    {
+      "width": 9,
+      "height": 9,
+      "seed": 6,
+      "clicks": 21,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 4.300000000745058
+    },
+    {
+      "width": 9,
+      "height": 9,
+      "seed": 7,
+      "clicks": 22,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 5.099999999627471
+    },
+    {
+      "width": 9,
+      "height": 9,
+      "seed": 8,
+      "clicks": 24,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 5.5
+    },
+    {
+      "width": 9,
+      "height": 9,
+      "seed": 9,
+      "clicks": 12,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 3.2999999998137355
+    },
+    {
+      "width": 9,
+      "height": 9,
+      "seed": 10,
+      "clicks": 15,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 5.1000000005587935
+    },
+    {
+      "width": 9,
+      "height": 9,
+      "seed": 11,
+      "clicks": 17,
+      "status": "\u6ca1\u6709\u65b0\u7684\u786e\u5b9a\u64cd\u4f5c\uff1b\u6982\u7387\u731c\u6d4b\u5df2\u5173\u95ed\u3002",
+      "elapsed": 4.1000000005587935
+    },
+    {
+      "width": 9,
+      "height": 9,
+      "seed": 12,
+      "clicks": 17,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 3.3999999994412065
+    },
+    {
+      "width": 16,
+      "height": 16,
+      "seed": 1,
+      "clicks": 65,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 23
+    },
+    {
+      "width": 16,
+      "height": 16,
+      "seed": 2,
+      "clicks": 118,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 40.90000000037253
+    },
+    {
+      "width": 16,
+      "height": 16,
+      "seed": 3,
+      "clicks": 77,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 25.200000000186265
+    },
+    {
+      "width": 16,
+      "height": 16,
+      "seed": 4,
+      "clicks": 96,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 27.399999999441206
+    },
+    {
+      "width": 16,
+      "height": 16,
+      "seed": 5,
+      "clicks": 70,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 23.90000000037253
+    },
+    {
+      "width": 16,
+      "height": 16,
+      "seed": 6,
+      "clicks": 86,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 27.59999999962747
+    },
+    {
+      "width": 16,
+      "height": 16,
+      "seed": 7,
+      "clicks": 63,
+      "status": "\u6ca1\u6709\u65b0\u7684\u786e\u5b9a\u64cd\u4f5c\uff1b\u6982\u7387\u731c\u6d4b\u5df2\u5173\u95ed\u3002",
+      "elapsed": 21.59999999962747
+    },
+    {
+      "width": 16,
+      "height": 16,
+      "seed": 8,
+      "clicks": 95,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 29.5
+    },
+    {
+      "width": 16,
+      "height": 16,
+      "seed": 9,
+      "clicks": 65,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 24.399999999441206
+    },
+    {
+      "width": 16,
+      "height": 16,
+      "seed": 10,
+      "clicks": 93,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 28.200000000186265
+    },
+    {
+      "width": 16,
+      "height": 16,
+      "seed": 11,
+      "clicks": 58,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 19.200000000186265
+    },
+    {
+      "width": 16,
+      "height": 16,
+      "seed": 12,
+      "clicks": 91,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 24.899999999441206
+    },
+    {
+      "width": 30,
+      "height": 16,
+      "seed": 1,
+      "clicks": 186,
+      "status": "\u6ca1\u6709\u65b0\u7684\u786e\u5b9a\u64cd\u4f5c\uff1b\u6982\u7387\u731c\u6d4b\u5df2\u5173\u95ed\u3002",
+      "elapsed": 84.40000000037253
+    },
+    {
+      "width": 30,
+      "height": 16,
+      "seed": 2,
+      "clicks": 253,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 111.90000000037253
+    },
+    {
+      "width": 30,
+      "height": 16,
+      "seed": 3,
+      "clicks": 157,
+      "status": "\u6ca1\u6709\u65b0\u7684\u786e\u5b9a\u64cd\u4f5c\uff1b\u6982\u7387\u731c\u6d4b\u5df2\u5173\u95ed\u3002",
+      "elapsed": 83.20000000018626
+    },
+    {
+      "width": 30,
+      "height": 16,
+      "seed": 4,
+      "clicks": 245,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 122.70000000018626
+    },
+    {
+      "width": 30,
+      "height": 16,
+      "seed": 5,
+      "clicks": 155,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 83.09999999962747
+    },
+    {
+      "width": 30,
+      "height": 16,
+      "seed": 6,
+      "clicks": 257,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 122.70000000018626
+    },
+    {
+      "width": 30,
+      "height": 16,
+      "seed": 7,
+      "clicks": 157,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 72.3999999994412
+    },
+    {
+      "width": 30,
+      "height": 16,
+      "seed": 8,
+      "clicks": 253,
+      "status": "\u6ca1\u6709\u65b0\u7684\u786e\u5b9a\u64cd\u4f5c\uff1b\u6982\u7387\u731c\u6d4b\u5df2\u5173\u95ed\u3002",
+      "elapsed": 103.8999999994412
+    },
+    {
+      "width": 30,
+      "height": 16,
+      "seed": 9,
+      "clicks": 166,
+      "status": "\u6ca1\u6709\u65b0\u7684\u786e\u5b9a\u64cd\u4f5c\uff1b\u6982\u7387\u731c\u6d4b\u5df2\u5173\u95ed\u3002",
+      "elapsed": 89
+    },
+    {
+      "width": 30,
+      "height": 16,
+      "seed": 10,
+      "clicks": 269,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 115.40000000037253
+    },
+    {
+      "width": 30,
+      "height": 16,
+      "seed": 11,
+      "clicks": 149,
+      "status": "\u6ca1\u6709\u65b0\u7684\u786e\u5b9a\u64cd\u4f5c\uff1b\u6982\u7387\u731c\u6d4b\u5df2\u5173\u95ed\u3002",
+      "elapsed": 77.40000000037253
+    },
+    {
+      "width": 30,
+      "height": 16,
+      "seed": 12,
+      "clicks": 227,
+      "status": "\u672c\u5c40\u5df2\u901a\u5173\u3002",
+      "elapsed": 225.59999999962747
+    }
+  ],
+  "errors": []
+}

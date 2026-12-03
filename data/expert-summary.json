@@ -1,0 +1,38 @@
+{
+  "board": {
+    "width": 30,
+    "height": 16,
+    "mines": 99
+  },
+  "attempts": 30,
+  "wins": 16,
+  "losses": 14,
+  "win_rate": 0.5333333333333333,
+  "success": {
+    "count": 16,
+    "mean_ms": 121.7,
+    "median_ms": 114.6,
+    "min_ms": 81.1,
+    "max_ms": 169.5,
+    "sum_ms": 1947.2
+  },
+  "failure": {
+    "count": 14,
+    "mean_ms": 133.1642857142857,
+    "median_ms": 123.0,
+    "min_ms": 60.7,
+    "max_ms": 231.7,
+    "sum_ms": 1864.3
+  },
+  "all": {
+    "count": 30,
+    "mean_ms": 127.05,
+    "median_ms": 114.94999999999999,
+    "min_ms": 60.7,
+    "max_ms": 231.7,
+    "sum_ms": 3811.5
+  },
+  "source": "author_report",
+  "order": "grouped_by_outcome_not_chronological",
+  "recording_is_separate": true
+}

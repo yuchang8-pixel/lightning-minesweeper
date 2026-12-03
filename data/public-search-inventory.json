@@ -1,0 +1,2783 @@
+{
+  "review_date": "2026-12-03",
+  "repository_count": 327,
+  "readmes_retrieved": 275,
+  "additional_documents": 69,
+  "additional_documents_retrieved": 69,
+  "repositories": [
+    {
+      "repository": "MasterGroosha/telegram-bombsweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/MasterGroosha/telegram-bombsweeper-bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A simple Minesweeper-like game"
+    },
+    {
+      "repository": "CosiNull/minesweeperBot",
+      "readme_url": "https://raw.githubusercontent.com/CosiNull/minesweeperBot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Python bot destroys Google Minesweeper"
+    },
+    {
+      "repository": "andrey-karklins/dota2_mineweeper_bot",
+      "readme_url": "https://raw.githubusercontent.com/andrey-karklins/dota2_mineweeper_bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Automatic solver for Dota 2 Act IV Minesweeper minigame"
+    },
+    {
+      "repository": "JochCool/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/JochCool/minesweeper-bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "I'm a Discord bot that can generate a random Minesweeper game using spoiler tags, for anyone to play!"
+    },
+    {
+      "repository": "gamescomputersplay/minesweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/gamescomputersplay/minesweeper-solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "N-dimensional minesweeper solver + bot that plays from screenshots"
+    },
+    {
+      "repository": "isjerryxiao/tgmsbot",
+      "readme_url": "https://raw.githubusercontent.com/isjerryxiao/tgmsbot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Python Telegram Minesweeper Bot"
+    },
+    {
+      "repository": "danielchang2002/MinesweeperBot",
+      "readme_url": "https://raw.githubusercontent.com/danielchang2002/MinesweeperBot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Simple minesweeper bot created with python and pyautogui"
+    },
+    {
+      "repository": "EnriqueMoran/google-minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/EnriqueMoran/google-minesweeper-bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Beat Google's minesweeper game"
+    },
+    {
+      "repository": "JohnyWaster/SaperBot",
+      "readme_url": "https://raw.githubusercontent.com/JohnyWaster/SaperBot/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "program, that plays saper and minesweeper by itself"
+    },
+    {
+      "repository": "luludotdev/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/luludotdev/minesweeper-bot/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Play minesweeper from within Discord!"
+    },
+    {
+      "repository": "tonyxty/minesweeper_bot",
+      "readme_url": "https://raw.githubusercontent.com/tonyxty/minesweeper_bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A telegram bot for minesweeper games"
+    },
+    {
+      "repository": "DeCoded-Void/Minesweeper_discord.py",
+      "readme_url": "https://raw.githubusercontent.com/DeCoded-Void/Minesweeper_discord.py/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A minesweeper command utilizing spoiler tags and embeds from discord."
+    },
+    {
+      "repository": "cbrwn/MinesweeperSolver",
+      "readme_url": "https://raw.githubusercontent.com/cbrwn/MinesweeperSolver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper Bot"
+    },
+    {
+      "repository": "Crazyscholarr/Magicnewton",
+      "readme_url": "https://raw.githubusercontent.com/Crazyscholarr/Magicnewton/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "# MagicNewton Bot - Automated Dice Rolling and Minesweeper Playing"
+    },
+    {
+      "repository": "DjDeveloperr/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/DjDeveloperr/Minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Serverless Minesweeper Discord Bot"
+    },
+    {
+      "repository": "T0nyX1ang/littlefish",
+      "readme_url": "https://raw.githubusercontent.com/T0nyX1ang/littlefish/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": ":fish: A bot for minesweeper league."
+    },
+    {
+      "repository": "MinaMaher0/Go-solve-minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/MinaMaher0/Go-solve-minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "golang script to solve minesweeper game"
+    },
+    {
+      "repository": "M4rkoHR/sweeperbot-py",
+      "readme_url": "https://raw.githubusercontent.com/M4rkoHR/sweeperbot-py/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Discord Minesweeper bot"
+    },
+    {
+      "repository": "Architkapoor13/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/Architkapoor13/Minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "AI bot plays the famous minesweeper game"
+    },
+    {
+      "repository": "s4ndhyac/Minesweeper-Bot",
+      "readme_url": "https://raw.githubusercontent.com/s4ndhyac/Minesweeper-Bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "An AI agent to play the Minesweeper game"
+    },
+    {
+      "repository": "T0nyX1ang/mswar-bot-autopvp",
+      "readme_url": "https://raw.githubusercontent.com/T0nyX1ang/mswar-bot-autopvp/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Bot with pvp feature in minesweeper war, side project of mswar-bot."
+    },
+    {
+      "repository": "Quillwerth/Minesweeper-AI",
+      "readme_url": "https://raw.githubusercontent.com/Quillwerth/Minesweeper-AI/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "An implementation of the popular Windows game \"Minesweeper\", and a simple bot capable of beating the game."
+    },
+    {
+      "repository": "FuzzAU/MinesweeperBot",
+      "readme_url": "https://raw.githubusercontent.com/FuzzAU/MinesweeperBot/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "My attempt to make minesweeper, an AI to play it, and learn python"
+    },
+    {
+      "repository": "AntonBergaker/MinesweeperDiscordBot",
+      "readme_url": "https://raw.githubusercontent.com/AntonBergaker/MinesweeperDiscordBot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper bot with pressable cells in in Discord using unique links for every cell."
+    },
+    {
+      "repository": "fossifer/minesweeperbot",
+      "readme_url": "https://raw.githubusercontent.com/fossifer/minesweeperbot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Telegram Minesweeper game bot"
+    },
+    {
+      "repository": "SamuelSoNChino/Minesweeper-Solver",
+      "readme_url": "https://raw.githubusercontent.com/SamuelSoNChino/Minesweeper-Solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper Solver is an automated tool designed to assist players in solving Minesweeper on the Minesweeper Online website developed in Python using OpenCV, NumPy and Pyatuogui. The project consists of two main components: Hint Overlay and a Bot."
+    },
+    {
+      "repository": "DorianAarno/Minesweeper-Discord-Bot",
+      "readme_url": "https://raw.githubusercontent.com/DorianAarno/Minesweeper-Discord-Bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Play interactive minesweeper with button components within discord! "
+    },
+    {
+      "repository": "JaxsonYorke/MineSweeper-DiscordBot",
+      "readme_url": "https://raw.githubusercontent.com/JaxsonYorke/MineSweeper-DiscordBot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Discord bot that allows you to play minesweeper in a chat"
+    },
+    {
+      "repository": "bilalalmassry/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/bilalalmassry/Minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Advanced Minesweeper Using Java, coming with new features like: Multiplayer (including bots players) up to 5 players, Score and Shields, Save and Load Games, Review Old Games"
+    },
+    {
+      "repository": "jackbotgames/jackbot",
+      "readme_url": "https://raw.githubusercontent.com/jackbotgames/jackbot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "discord bot that allows the playing of games like minesweeper, rock paper scissors, and tic tac toe all within the confines of discord."
+    },
+    {
+      "repository": "reilleya/autosweeper",
+      "readme_url": "https://raw.githubusercontent.com/reilleya/autosweeper/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "A bot for Windows minesweeper that I wrote in high school."
+    },
+    {
+      "repository": "devmmk/minroob-expert",
+      "readme_url": "https://raw.githubusercontent.com/devmmk/minroob-expert/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "This bot uses advanced algorithms to analyze the Minesweeper game board and make optimal moves"
+    },
+    {
+      "repository": "vsmart-06/minesweeper-hosting",
+      "readme_url": "https://raw.githubusercontent.com/vsmart-06/minesweeper-hosting/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "The official repository where I will store the files for the stable version of my minesweeper bot!"
+    },
+    {
+      "repository": "Pneuma00/MinesweeperBot",
+      "readme_url": "https://raw.githubusercontent.com/Pneuma00/MinesweeperBot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A minesweeper game discord bot."
+    },
+    {
+      "repository": "EliasJRH/EZSweeper",
+      "readme_url": "https://raw.githubusercontent.com/EliasJRH/EZSweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A bot that plays Google minesweeper."
+    },
+    {
+      "repository": "artyhoo/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/artyhoo/Minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Game with a bot"
+    },
+    {
+      "repository": "hoopengo/self-bot",
+      "readme_url": "https://raw.githubusercontent.com/hoopengo/self-bot/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "self bot with minesweeper"
+    },
+    {
+      "repository": "NurMarvin/MineSweeperBot",
+      "readme_url": "https://raw.githubusercontent.com/NurMarvin/MineSweeperBot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Discord MineSweeper Bot"
+    },
+    {
+      "repository": "LordAkkarin/powersweeper",
+      "readme_url": "https://raw.githubusercontent.com/LordAkkarin/powersweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Minesweeper bot implementation."
+    },
+    {
+      "repository": "lumixing/minesweepa",
+      "readme_url": "https://raw.githubusercontent.com/lumixing/minesweepa/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "discord.js minesweeper bot using canvas images"
+    },
+    {
+      "repository": "Fish49/MinesweeperSolver",
+      "readme_url": "https://raw.githubusercontent.com/Fish49/MinesweeperSolver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "MinesweeperSover is a clever python bot that can quickly solve Minesweeper!"
+    },
+    {
+      "repository": "onenok/Minesweeperbot-DeBug-",
+      "readme_url": "https://raw.githubusercontent.com/onenok/Minesweeperbot-DeBug-/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "a bot to play Minesweeper"
+    },
+    {
+      "repository": "dtpu/GoogleMinesweeperBot",
+      "readme_url": "https://raw.githubusercontent.com/dtpu/GoogleMinesweeperBot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Bot to beat google minesweeper!"
+    },
+    {
+      "repository": "sprtkd/minesweeperRobotics",
+      "readme_url": "https://raw.githubusercontent.com/sprtkd/minesweeperRobotics/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "move a bot over a surface searching for IR strobes using image processing"
+    },
+    {
+      "repository": "NicholasCartaxo/Minesweeper-Bot",
+      "readme_url": "https://raw.githubusercontent.com/NicholasCartaxo/Minesweeper-Bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Python Minesweeper Bot that uses openCV"
+    },
+    {
+      "repository": "Team-WAVE-x/Minesweeper-Bot",
+      "readme_url": "https://raw.githubusercontent.com/Team-WAVE-x/Minesweeper-Bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "지뢰찾기 봇"
+    },
+    {
+      "repository": "Psycho-Ray/Minesweeper-Bot",
+      "readme_url": "https://raw.githubusercontent.com/Psycho-Ray/Minesweeper-Bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "This is a bot that solves the classic Windows Minesweeper game found at https://minesweeper.online/"
+    },
+    {
+      "repository": "ZZPot/AntiMine",
+      "readme_url": "https://raw.githubusercontent.com/ZZPot/AntiMine/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Simple mine sweeper bot (OpenCV)"
+    },
+    {
+      "repository": "bmV3Qmll/minesweeper-terminator",
+      "readme_url": "https://raw.githubusercontent.com/bmV3Qmll/minesweeper-terminator/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "An intelligent bot that crack minesweeper"
+    },
+    {
+      "repository": "Bigerthan/Fast-Minesweeper-Bot-Python-Playwright",
+      "readme_url": "https://raw.githubusercontent.com/Bigerthan/Fast-Minesweeper-Bot-Python-Playwright/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper Solver Bot --- with Playwright library"
+    },
+    {
+      "repository": "ZBerritt/minesweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/ZBerritt/minesweeper-solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A bot for absolutely destroying google minesweeper"
+    },
+    {
+      "repository": "asadsabir/minesweeper-rl",
+      "readme_url": "https://raw.githubusercontent.com/asadsabir/minesweeper-rl/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Reinforcement Learning bot for minesweeper using openAI gym and stablebaselines3"
+    },
+    {
+      "repository": "SpaceTurtle-git/Automated-Minesweeper-Python-Bot",
+      "readme_url": "https://raw.githubusercontent.com/SpaceTurtle-git/Automated-Minesweeper-Python-Bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A smart bot that plays Minesweeper perfectly by reading your screen. It analyzes numbers and hidden tiles using set theory to clear boards and flag bombs instantly. When stuck in a deadlock, it calculates the exact mathematical odds of every square to take the safest gamble. Just start it and watch it win."
+    },
+    {
+      "repository": "thenorthstar/HaxBall-MineSweeperBot",
+      "readme_url": "https://raw.githubusercontent.com/thenorthstar/HaxBall-MineSweeperBot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Public Mine Sweeper Bot for HaxBall"
+    },
+    {
+      "repository": "dospiir/minesweeper-cli",
+      "readme_url": "https://raw.githubusercontent.com/dospiir/minesweeper-cli/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "a mimic of real minesweeper for possible auto solving bot in the future"
+    },
+    {
+      "repository": "absxl/minesweeper-discord.py",
+      "readme_url": "https://raw.githubusercontent.com/absxl/minesweeper-discord.py/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A minesweeper command utilizing spoiler tags and embeds from discord. The file in this repository is a cog and can be loaded into an existing bot."
+    },
+    {
+      "repository": "Acr1mony/letsminesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/Acr1mony/letsminesweeper-bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Let's Minesweeper(一起来扫雷)自动辅助程序，基于Python3.10+和3个依赖库"
+    },
+    {
+      "repository": "UltraMachine/mines-bot",
+      "readme_url": "https://raw.githubusercontent.com/UltraMachine/mines-bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Bot for solving Minesweeper, written in Rust with \"AutoPilot\" GUI automation library."
+    },
+    {
+      "repository": "slo0ey/Saturn-old",
+      "readme_url": "https://raw.githubusercontent.com/slo0ey/Saturn-old/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "MineSweeper Discord Bot Project. "
+    },
+    {
+      "repository": "otomist/sweeper",
+      "readme_url": "https://raw.githubusercontent.com/otomist/sweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A simple minesweeper bot that works on minesweeper.io"
+    },
+    {
+      "repository": "lomnom/MineSweep",
+      "readme_url": "https://raw.githubusercontent.com/lomnom/MineSweep/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper bot"
+    },
+    {
+      "repository": "DiegoSxnpai/MineSweeper_Bot2",
+      "readme_url": "https://raw.githubusercontent.com/DiegoSxnpai/MineSweeper_Bot2/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "MineSweeper Bot2"
+    },
+    {
+      "repository": "kuroni/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/kuroni/minesweeper-bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper bot for Minesweeper X client"
+    },
+    {
+      "repository": "cholekcoche/Minesweeper-AI",
+      "readme_url": "https://raw.githubusercontent.com/cholekcoche/Minesweeper-AI/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper game + bot"
+    },
+    {
+      "repository": "samhattangady/nimbus2018",
+      "readme_url": "https://raw.githubusercontent.com/samhattangady/nimbus2018/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A minesweeper bot."
+    },
+    {
+      "repository": "evgenykislov/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/evgenykislov/minesweeper-bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper game bot"
+    },
+    {
+      "repository": "Russellgoke/MinesweeperBot",
+      "readme_url": "https://raw.githubusercontent.com/Russellgoke/MinesweeperBot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "fredimachado/MinesweeperBot",
+      "readme_url": "https://raw.githubusercontent.com/fredimachado/MinesweeperBot/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Playing around with BlackMagic and MineSweeper (reading memory and injecting assembly code)"
+    },
+    {
+      "repository": "piluguji/MinesweeperBot",
+      "readme_url": "https://raw.githubusercontent.com/piluguji/MinesweeperBot/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Utilizing knowledge based AI algorithms, the computer is able to play minesweeper at shocking speeds. Two versions of the program are implemented (a pure AI version solving 20x20 grid and playable version on a 8x8 grid). "
+    },
+    {
+      "repository": "abertell/minesweeper_solver",
+      "readme_url": "https://raw.githubusercontent.com/abertell/minesweeper_solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper solver (designed for online_minesweeper bot API)"
+    },
+    {
+      "repository": "johndaniels/Minesweeper-Bot",
+      "readme_url": "https://raw.githubusercontent.com/johndaniels/Minesweeper-Bot/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "plays minesweeper, hopefully."
+    },
+    {
+      "repository": "jBugman/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/jBugman/minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper playing robot"
+    },
+    {
+      "repository": "ljdoig/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/ljdoig/Minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper game and bot"
+    },
+    {
+      "repository": "Jef-Ed/boom-bot",
+      "readme_url": "https://raw.githubusercontent.com/Jef-Ed/boom-bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper multiplayer discord bot"
+    },
+    {
+      "repository": "Yolwoocle/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/Yolwoocle/Minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Python Minesweeper Discord Bot"
+    },
+    {
+      "repository": "YeahNotSewerSide/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/YeahNotSewerSide/Minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Discord bot with game Minesweeper"
+    },
+    {
+      "repository": "JDuffy135/Minesweeper-Bot-Python",
+      "readme_url": "https://raw.githubusercontent.com/JDuffy135/Minesweeper-Bot-Python/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Python script that plays games on minesweeper.one and minesweeper.online"
+    },
+    {
+      "repository": "spookybear0/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/spookybear0/minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "simple minesweeper game with procedural solver bot"
+    },
+    {
+      "repository": "yashtx/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/yashtx/minesweeper-bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "An AI to play minesweeper"
+    },
+    {
+      "repository": "Rektroth/AISweeper",
+      "readme_url": "https://raw.githubusercontent.com/Rektroth/AISweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A bot that plays Minesweeper."
+    },
+    {
+      "repository": "benbertrands/MineSweeperBot",
+      "readme_url": "https://raw.githubusercontent.com/benbertrands/MineSweeperBot/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Minesweeper bot using neuroph framework"
+    },
+    {
+      "repository": "keshavgupta21/minesweeper_bot",
+      "readme_url": "https://raw.githubusercontent.com/keshavgupta21/minesweeper_bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Bot that plays MineSweeper"
+    },
+    {
+      "repository": "denarvi/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/denarvi/Minesweeper/main/readme.md",
+      "retrieved": true,
+      "error": null,
+      "description": "An AI bot to solve a game of minesweeper"
+    },
+    {
+      "repository": "wseme/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/wseme/Minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Java Minesweeper bot. The GUI allows the bot to run minesweeper and customize the game. The Windows Minesweeper only works with Windows XP."
+    },
+    {
+      "repository": "suyashtrivedi99/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/suyashtrivedi99/minesweeper-bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Using Convolutional Neural Networks (with the help Python's Keras library), alongwith some GUI automation modules to make a Bot for solving the famous Minesweeper game."
+    },
+    {
+      "repository": "pngapple/minesweeper_bot",
+      "readme_url": "https://raw.githubusercontent.com/pngapple/minesweeper_bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "badblues/minesweeper_bot",
+      "readme_url": "https://raw.githubusercontent.com/badblues/minesweeper_bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "cooperuser/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/cooperuser/minesweeper-bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Discord bot that allows you to play MineSweeper"
+    },
+    {
+      "repository": "zz26zz26/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/zz26zz26/minesweeper-bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "扫雷策略胜率测试"
+    },
+    {
+      "repository": "robertophi/minesweeper_bot",
+      "readme_url": "https://raw.githubusercontent.com/robertophi/minesweeper_bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "An automatic minesweeper solver, for the advanced mode"
+    },
+    {
+      "repository": "SirWax/Minesweeper-Bot",
+      "readme_url": "https://raw.githubusercontent.com/SirWax/Minesweeper-Bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "I created a bot to solve Minesweeper. "
+    },
+    {
+      "repository": "EmilyBZhang/Minesweeper-Bot",
+      "readme_url": "https://raw.githubusercontent.com/EmilyBZhang/Minesweeper-Bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Bot that solves Minesweeper on minesweeperonline.com (given hard-coded images and window coordinates)."
+    },
+    {
+      "repository": "dirtydar/Minesweeper-Bot",
+      "readme_url": "https://raw.githubusercontent.com/dirtydar/Minesweeper-Bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "This is a minesweeper bot that i made with myself. It is still not perfect. To use it you have to use 1920x1080 resolution and then keep the website on 125% zooming."
+    },
+    {
+      "repository": "pohmelie/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/pohmelie/minesweeper-bot/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "https://www.youtube.com/watch?v=eflGQUb-nW4"
+    },
+    {
+      "repository": "JHertz5/minesweeper_bot",
+      "readme_url": "https://raw.githubusercontent.com/JHertz5/minesweeper_bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper bot using simple CV and probability based algorithm"
+    },
+    {
+      "repository": "iManojrk/Minesweeper-ai-bot",
+      "readme_url": "https://raw.githubusercontent.com/iManojrk/Minesweeper-ai-bot/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Minesweeper player bot using Artificial Intelligence"
+    },
+    {
+      "repository": "silasporth/Minesweeper-Discord-Bot",
+      "readme_url": "https://raw.githubusercontent.com/silasporth/Minesweeper-Discord-Bot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Bot to play Minesweeper with."
+    },
+    {
+      "repository": "MitulNakrani003/MinesweeperAIBot",
+      "readme_url": "https://raw.githubusercontent.com/MitulNakrani003/MinesweeperAIBot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "The Minesweeper AI bot project is designed to automate gameplay in the classic Minesweeper game using advanced reinforcement learning techniques."
+    },
+    {
+      "repository": "StanislavNikolov/minesweeper-opencv-bot",
+      "readme_url": "https://raw.githubusercontent.com/StanislavNikolov/minesweeper-opencv-bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Bot that plays hexagonal minesweeper needing only pixel data and mouse control. opencv + z3"
+    },
+    {
+      "repository": "dmaksky/minesweeper_tg_bot",
+      "readme_url": "https://raw.githubusercontent.com/dmaksky/minesweeper_tg_bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Telegram bot that allows users to play Minesweeper directly in their chat"
+    },
+    {
+      "repository": "lucky-bai/MSolver",
+      "readme_url": "https://raw.githubusercontent.com/lucky-bai/MSolver/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "A small, self-contained minesweeper solver written in Java"
+    },
+    {
+      "repository": "DavidNHill/JSMinesweeper",
+      "readme_url": "https://raw.githubusercontent.com/DavidNHill/JSMinesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper player, solver and analyser in javascript"
+    },
+    {
+      "repository": "haveaLukeatthis/SelfSolvingMinesweeper",
+      "readme_url": "https://raw.githubusercontent.com/haveaLukeatthis/SelfSolvingMinesweeper/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "A self-solving minesweeper project in python"
+    },
+    {
+      "repository": "mrgriscom/minesweepr",
+      "readme_url": "https://raw.githubusercontent.com/mrgriscom/minesweepr/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "a minesweeper solver and html5 game client"
+    },
+    {
+      "repository": "sdlee94/Minesweeper-AI-Reinforcement-Learning",
+      "readme_url": "https://raw.githubusercontent.com/sdlee94/Minesweeper-AI-Reinforcement-Learning/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper Solver Using Artificial Intelligence (Reinforcement Learning)"
+    },
+    {
+      "repository": "jakejhansen/minesweeper_solver",
+      "readme_url": "https://raw.githubusercontent.com/jakejhansen/minesweeper_solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A minesweeper solver"
+    },
+    {
+      "repository": "mortii/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/mortii/Minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "minesweeper solver in java"
+    },
+    {
+      "repository": "squarejellyfish/python-minesweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/squarejellyfish/python-minesweeper-solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "madewokherd/mines",
+      "readme_url": "https://raw.githubusercontent.com/madewokherd/mines/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "A minesweeper solver in Python"
+    },
+    {
+      "repository": "DavidNHill/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/DavidNHill/Minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "My Minesweeper implementation with automated Solver"
+    },
+    {
+      "repository": "idobatter/wxAutoMine",
+      "readme_url": "https://raw.githubusercontent.com/idobatter/wxAutoMine/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "minesweeper solver ( python winmine.exe auto cruiser )"
+    },
+    {
+      "repository": "JohnnyDeuss/minesweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/JohnnyDeuss/minesweeper-solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A probabilistic solver for minesweeper"
+    },
+    {
+      "repository": "yujinwunz/MineSolver2",
+      "readme_url": "https://raw.githubusercontent.com/yujinwunz/MineSolver2/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "An algorithmic revisit of my old Minesweeper solver. This time, with more algorithms!"
+    },
+    {
+      "repository": "Borthralla/MineSolver",
+      "readme_url": "https://raw.githubusercontent.com/Borthralla/MineSolver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Solves For Probabilities of all Cells in a Minesweeper Board"
+    },
+    {
+      "repository": "h0rban/minesweeper-online-solver",
+      "readme_url": "https://raw.githubusercontent.com/h0rban/minesweeper-online-solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "MineSweeper Online Solver with Selenium"
+    },
+    {
+      "repository": "jaredcassoutt/minesweeper_swiftui",
+      "readme_url": "https://raw.githubusercontent.com/jaredcassoutt/minesweeper_swiftui/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "An open-source Minesweeper app designed for relaxation, with a clean, minimalist interface. Built with SwiftUI for an intuitive experience, this app brings puzzle-solving and calming gameplay together in a smooth, responsive design."
+    },
+    {
+      "repository": "b1f6c1c4/MineSweeperProb",
+      "readme_url": "https://raw.githubusercontent.com/b1f6c1c4/MineSweeperProb/cmake/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A deterministic Minesweeper solver"
+    },
+    {
+      "repository": "TomWildenhain/mineassist",
+      "readme_url": "https://raw.githubusercontent.com/TomWildenhain/mineassist/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Skips the boring parts of minesweeper by automatically solving parts of the board.  Works only on the Windows 7 version."
+    },
+    {
+      "repository": "SnowOnion/The_Science_and_Art_of_Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/SnowOnion/The_Science_and_Art_of_Minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "扫雷的科学与艺术（未完成）。Try to solve minesweeper game automatically, efficiently (not yet succeeded). 踩地雷的科學與藝術（未完成）。"
+    },
+    {
+      "repository": "arcs-/Minesweeper-Solver",
+      "readme_url": "https://raw.githubusercontent.com/arcs-/Minesweeper-Solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Minesweeper solver based on Java"
+    },
+    {
+      "repository": "feather16/auto-minesweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/feather16/auto-minesweeper-solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "マインスイーパを自動で解きます。盤面の検出からクリックまで全て自動で行います。"
+    },
+    {
+      "repository": "joeyuh/minebot",
+      "readme_url": "https://raw.githubusercontent.com/joeyuh/minebot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A program that solves minesweeper"
+    },
+    {
+      "repository": "neonrights/swinemeeper",
+      "readme_url": "https://raw.githubusercontent.com/neonrights/swinemeeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper solvers"
+    },
+    {
+      "repository": "totte174/minesolve",
+      "readme_url": "https://raw.githubusercontent.com/totte174/minesolve/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A highly optimized Minesweeper solver implemented in C designed for efficiency and high win rates."
+    },
+    {
+      "repository": "nabenabe0928/mine-sweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/nabenabe0928/mine-sweeper-solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Minesweeper solver for the exact per-cell bomb probabilities computation via constraint satisfaction and combinatorial inference. This solver combines deterministic deduction, DFS with pruning, and probability normalization."
+    },
+    {
+      "repository": "ming-t18/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/ming-t18/Minesweeper/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "A minesweeper solver written in Java."
+    },
+    {
+      "repository": "kqb/Minesweeper-CSP-Solver",
+      "readme_url": "https://raw.githubusercontent.com/kqb/Minesweeper-CSP-Solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "elsy0111/MineSweeperSolver",
+      "readme_url": "https://raw.githubusercontent.com/elsy0111/MineSweeperSolver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "自動でマインスイーパーを解いてくれるやつ"
+    },
+    {
+      "repository": "jwseph/google-minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/jwseph/google-minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "💣 solves google minesweeper hard in 3s"
+    },
+    {
+      "repository": "roozbehsayadi/Minesweeper-AI-Agent",
+      "readme_url": "https://raw.githubusercontent.com/roozbehsayadi/Minesweeper-AI-Agent/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Solving the good, old minesweeper game using artificial intelligence. "
+    },
+    {
+      "repository": "Ar-Kareem/puzzle_solver",
+      "readme_url": "https://raw.githubusercontent.com/Ar-Kareem/puzzle_solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "This repo containts solvers for countless (90+) types of puzzles (like Sudoku, Minesweeper, etc.) with a simple python API."
+    },
+    {
+      "repository": "Yinghao-Li/Minesweeper-for-LLM",
+      "readme_url": "https://raw.githubusercontent.com/Yinghao-Li/Minesweeper-for-LLM/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Code for paper: Assessing Logical Puzzle Solving in Large Language Models: Insights from a Minesweeper Case Study"
+    },
+    {
+      "repository": "aryankeluskar/irina.minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/aryankeluskar/irina.minesweeper/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "AI that solves Minesweeper. Uses a probabilistic approach, scans the grid, trains a Reinforcement Learning model to take decisions based on the existing grid, and marks the grid with mines to complete the game. "
+    },
+    {
+      "repository": "ryan112358/AI-GameTheory",
+      "readme_url": "https://raw.githubusercontent.com/ryan112358/AI-GameTheory/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "This repository contains code that solves some of the games I've analyzed such as Nim, Farkle, Blackjack, Minesweeper, Sudoku, etc."
+    },
+    {
+      "repository": "EdLogg/MineSweeper",
+      "readme_url": "https://raw.githubusercontent.com/EdLogg/MineSweeper/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "MineSweeper solver"
+    },
+    {
+      "repository": "Kruk-m0/MinesweeperSolver",
+      "readme_url": "https://raw.githubusercontent.com/Kruk-m0/MinesweeperSolver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Python script made to beat classic Minesweeper as fast as possible "
+    },
+    {
+      "repository": "d0x2f/Casspir.rs",
+      "readme_url": "https://raw.githubusercontent.com/d0x2f/Casspir.rs/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper puzzle generator and solver."
+    },
+    {
+      "repository": "qqwref/doms",
+      "readme_url": "https://raw.githubusercontent.com/qqwref/doms/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Deterministically Optimal Minesweeper Solver"
+    },
+    {
+      "repository": "supat-roong/minesweeper_solver",
+      "readme_url": "https://raw.githubusercontent.com/supat-roong/minesweeper_solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Python application that automatically solves Minesweeper using computer vision, probabilistic decision making, and custom OCR. Features include real-time board detection, intelligent move selection, and comprehensive debug visualization tools."
+    },
+    {
+      "repository": "yujinwunz/MineSolver",
+      "readme_url": "https://raw.githubusercontent.com/yujinwunz/MineSolver/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Windows 7 and windows vista minesweeper solver"
+    },
+    {
+      "repository": "raunit-x/Puzzles-Solver",
+      "readme_url": "https://raw.githubusercontent.com/raunit-x/Puzzles-Solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Some day to day puzzles solved using C++!"
+    },
+    {
+      "repository": "Loufe/GroundPenetratingRadar",
+      "readme_url": "https://raw.githubusercontent.com/Loufe/GroundPenetratingRadar/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "An old learning project, a C# Windows 7 Minesweeper Solver Using Visual Screen Reading"
+    },
+    {
+      "repository": "Semy0nBu/the-farmer-was-replaced",
+      "readme_url": "https://raw.githubusercontent.com/Semy0nBu/the-farmer-was-replaced/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Scripts and guides for The Farmer Was Replaced and The Miner Was Replaced DLC: early-game farms, drones, polyculture, mining and puzzle solvers."
+    },
+    {
+      "repository": "SukhatankarSV/Multiplayer-Minesweeper-with-AI-Solver",
+      "readme_url": "https://raw.githubusercontent.com/SukhatankarSV/Multiplayer-Minesweeper-with-AI-Solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Web-based Multiplayer Minesweeper game with AI solver using Node.js and Express.js"
+    },
+    {
+      "repository": "AlecHero/ProjectMinesweeper",
+      "readme_url": "https://raw.githubusercontent.com/AlecHero/ProjectMinesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper solver osv."
+    },
+    {
+      "repository": "tomcdonnell/minesweeper_solver_text_cpp",
+      "readme_url": "https://raw.githubusercontent.com/tomcdonnell/minesweeper_solver_text_cpp/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Command-line minesweeper solver."
+    },
+    {
+      "repository": "DavidNHill/Minesweeper2",
+      "readme_url": "https://raw.githubusercontent.com/DavidNHill/Minesweeper2/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Minesweeper solver in c# specialising in large boards"
+    },
+    {
+      "repository": "FabianGalis/minesweeper-sat",
+      "readme_url": "https://raw.githubusercontent.com/FabianGalis/minesweeper-sat/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A SAT-based Minesweeper solver"
+    },
+    {
+      "repository": "timjb/minesweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/timjb/minesweeper-solver/gh-pages/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Constraints-based algorithm for solving MineSweeper"
+    },
+    {
+      "repository": "reg1rugas/MinesweeperAi",
+      "readme_url": "https://raw.githubusercontent.com/reg1rugas/MinesweeperAi/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Solve any minesweeper board"
+    },
+    {
+      "repository": "Bossiq/bossiq-minesweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/Bossiq/bossiq-minesweeper-solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Playable Minesweeper with a solver (JavaFX)"
+    },
+    {
+      "repository": "udon1206/minesweeper_solver_14",
+      "readme_url": "https://raw.githubusercontent.com/udon1206/minesweeper_solver_14/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "MahakSe/minesweeper-ai-solver",
+      "readme_url": "https://raw.githubusercontent.com/MahakSe/minesweeper-ai-solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "MinesweeperAI is a Python-based artificial intelligence agent designed to play the classic Minesweeper game. Using propositional logic and inference-based knowledge representation, the AI identifies mines and safe cells, allowing it to make informed moves. "
+    },
+    {
+      "repository": "jwang541/Minesweeper-Solver-SAT",
+      "readme_url": "https://raw.githubusercontent.com/jwang541/Minesweeper-Solver-SAT/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "💣 Minesweeper solver implemented using pysat and visualized using pygame. Also a version of Minesweeper with no guessing needed!"
+    },
+    {
+      "repository": "ArtUkrainskiy/PythonConsoleMinesweeper",
+      "readme_url": "https://raw.githubusercontent.com/ArtUkrainskiy/PythonConsoleMinesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper in 66 Lines of Python and Automatic Solver"
+    },
+    {
+      "repository": "puketez/LootGamesSolver",
+      "readme_url": "https://raw.githubusercontent.com/puketez/LootGamesSolver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Client-side Minesweeper and Simon Says solver overlay for LootGames. Minecraft 1.7.10 Forge."
+    },
+    {
+      "repository": "Xiang511/GitHub-Contribution-Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/Xiang511/GitHub-Contribution-Minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Turn your GitHub contribution heatmap into a Minesweeper board. Includes advanced auto-solver, replay, and exportable animated SVG."
+    },
+    {
+      "repository": "bradmarder/MSEngine",
+      "readme_url": "https://raw.githubusercontent.com/bradmarder/MSEngine/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A High Performance Zero Allocation Minesweeper Engine/Solver Built with c# 10 and .NET 6"
+    },
+    {
+      "repository": "camwick/Minesweeper-Solver",
+      "readme_url": "https://raw.githubusercontent.com/camwick/Minesweeper-Solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Fun programming project to automatically solve minesweeper boards"
+    },
+    {
+      "repository": "petersohn/mine-solver",
+      "readme_url": "https://raw.githubusercontent.com/petersohn/mine-solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper solver"
+    },
+    {
+      "repository": "Bernton/SweeperSolver_2",
+      "readme_url": "https://raw.githubusercontent.com/Bernton/SweeperSolver_2/master/readme.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper solver AI."
+    },
+    {
+      "repository": "amluu/MinesweeperSolver",
+      "readme_url": "https://raw.githubusercontent.com/amluu/MinesweeperSolver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Opens and solves the Google Minesweeper game"
+    },
+    {
+      "repository": "ming-t18/MinesweeperFSharp",
+      "readme_url": "https://raw.githubusercontent.com/ming-t18/MinesweeperFSharp/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A minesweeper solver written in F#."
+    },
+    {
+      "repository": "idkidknow/solver14mv",
+      "readme_url": "https://raw.githubusercontent.com/idkidknow/solver14mv/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Solver for 14 Minesweeper Variants (14mv)."
+    },
+    {
+      "repository": "FelipeMFlores/MinesweeperAutomaticSolver",
+      "readme_url": "https://raw.githubusercontent.com/FelipeMFlores/MinesweeperAutomaticSolver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Autimatic Plays \"Mines\" from Simon Tatham's Portable Puzzle Collection"
+    },
+    {
+      "repository": "pbhuss/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/pbhuss/minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper game w/ solver"
+    },
+    {
+      "repository": "d-nabokov/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/d-nabokov/Minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Solver for minesweeper game"
+    },
+    {
+      "repository": "chenguo/ms_solve",
+      "readme_url": "https://raw.githubusercontent.com/chenguo/ms_solve/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Minesweeper consistency problem solver"
+    },
+    {
+      "repository": "Alex1607/Rust-Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/Alex1607/Rust-Minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "An experimental Minesweeper Field Generator and Solver written in Rust"
+    },
+    {
+      "repository": "ljishen/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/ljishen/Minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper and AI Solver Implementation in Haskell"
+    },
+    {
+      "repository": "Mushroomizer/Dota2MinesweeperSolver",
+      "readme_url": "https://raw.githubusercontent.com/Mushroomizer/Dota2MinesweeperSolver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Solve act 4 minesweeper"
+    },
+    {
+      "repository": "gugod/vnc-minechan",
+      "readme_url": "https://raw.githubusercontent.com/gugod/vnc-minechan/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Minesweeper Solver. Perl + VNC based."
+    },
+    {
+      "repository": "kiliankoe/minesweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/kiliankoe/minesweeper-solver/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "old and very abandoned WIP java tool to win at minesweeper"
+    },
+    {
+      "repository": "lorenyu/Minesweeper-Solver",
+      "readme_url": "https://raw.githubusercontent.com/lorenyu/Minesweeper-Solver/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Program that plays minesweeper for you. Works on Windows XP."
+    },
+    {
+      "repository": "danamlund/minesweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/danamlund/minesweeper-solver/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "A minesweeper terminal solver and game"
+    },
+    {
+      "repository": "Mitra98t/minesweeper_solver",
+      "readme_url": "https://raw.githubusercontent.com/Mitra98t/minesweeper_solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Simple tui minesweeper solver in rust"
+    },
+    {
+      "repository": "krisb1220/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/krisb1220/minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "This is a fully complete Minesweeper game. Minesweeper solver coming after! "
+    },
+    {
+      "repository": "PetrGlad/robo-minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/PetrGlad/robo-minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Algorithm (solver) that plays Minesweeper game"
+    },
+    {
+      "repository": "mw-xyz/mwnesweeper",
+      "readme_url": "https://raw.githubusercontent.com/mw-xyz/mwnesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper with a solver & keyboard controls"
+    },
+    {
+      "repository": "McAJBen/MinesweeperAI",
+      "readme_url": "https://raw.githubusercontent.com/McAJBen/MinesweeperAI/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Java Minesweeper Solved by an AI."
+    },
+    {
+      "repository": "TachikakaMin/MineSweeperAI",
+      "readme_url": "https://raw.githubusercontent.com/TachikakaMin/MineSweeperAI/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Mine sweeper solver and judge"
+    },
+    {
+      "repository": "bad-antics/ltl-minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/bad-antics/ltl-minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Terminal minesweeper with solver and 3BV scoring."
+    },
+    {
+      "repository": "AliRezaBeigy/MineSweeperSolver",
+      "readme_url": "https://raw.githubusercontent.com/AliRezaBeigy/MineSweeperSolver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Image Processing Project to solve Mine Sweeper Games"
+    },
+    {
+      "repository": "Azazel-r/minesweeper-naive-solver",
+      "readme_url": "https://raw.githubusercontent.com/Azazel-r/minesweeper-naive-solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "lrvideckis/Minesweeper_Android",
+      "readme_url": "https://raw.githubusercontent.com/lrvideckis/Minesweeper_Android/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper Android App with solver & no-guess boards"
+    },
+    {
+      "repository": "POSiTiiiV/MinesweeperAI",
+      "readme_url": "https://raw.githubusercontent.com/POSiTiiiV/MinesweeperAI/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Python implementation of the classic Minesweeper game with an AI solver that uses logical deduction to play automatically."
+    },
+    {
+      "repository": "JamesCondon9/Minesweeper-AI",
+      "readme_url": "https://raw.githubusercontent.com/JamesCondon9/Minesweeper-AI/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper \"dark-mode\" clone and AI solver project 💣"
+    },
+    {
+      "repository": "impal0r/pyMinesweeper",
+      "readme_url": "https://raw.githubusercontent.com/impal0r/pyMinesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Minesweeper implementation in modern Python, as well as an automatic minesweeper solver."
+    },
+    {
+      "repository": "DavidNHill/mspe.node",
+      "readme_url": "https://raw.githubusercontent.com/DavidNHill/mspe.node/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "My solver written as a Node.js solution"
+    },
+    {
+      "repository": "farid-khelil/Minesweeper-selenium-automatic-solver",
+      "readme_url": "https://raw.githubusercontent.com/farid-khelil/Minesweeper-selenium-automatic-solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "jesper-olsen/minesweeper-rs",
+      "readme_url": "https://raw.githubusercontent.com/jesper-olsen/minesweeper-rs/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A classic game of Minesweeper for the terminal. Includes a solver."
+    },
+    {
+      "repository": "YosefMac/MinesweeperAgent",
+      "readme_url": "https://raw.githubusercontent.com/YosefMac/MinesweeperAgent/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": " Artificial intelligence agent that solves the classic game of Minesweeper"
+    },
+    {
+      "repository": "Fren2804/Minesweeper-AI",
+      "readme_url": "https://raw.githubusercontent.com/Fren2804/Minesweeper-AI/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "This is an AI created in Python to solve minesweeperonline.com"
+    },
+    {
+      "repository": "nubDotDev/Old-Sweepy",
+      "readme_url": "https://raw.githubusercontent.com/nubDotDev/Old-Sweepy/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Minesweeper AI that works on minesweeperonline.com"
+    },
+    {
+      "repository": "Discord-PrimeBot/MineSweeperOnline.Com-Bot",
+      "readme_url": "https://raw.githubusercontent.com/Discord-PrimeBot/MineSweeperOnline.Com-Bot/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Bot for MineSweeperOnline.com"
+    },
+    {
+      "repository": "ltnhanst94/Minesweeperonline.com-Bot",
+      "readme_url": "https://raw.githubusercontent.com/ltnhanst94/Minesweeperonline.com-Bot/Simple-Bot/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeperonline.com Bot viết bằng AutoIt"
+    },
+    {
+      "repository": "JavierVargasGk/MinesweeperAI",
+      "readme_url": "https://raw.githubusercontent.com/JavierVargasGk/MinesweeperAI/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper Python algorythm, currently works for minesweeperonline.com"
+    },
+    {
+      "repository": "Nickeley101/minesweep",
+      "readme_url": "https://raw.githubusercontent.com/Nickeley101/minesweep/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "solve minesweeperonline.com"
+    },
+    {
+      "repository": "cab-games/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/cab-games/minesweeper/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "From https://minesweeperonline.com"
+    },
+    {
+      "repository": "eduard-romaniuk/minesweeper-hide-footer-chrome-extension",
+      "readme_url": "https://raw.githubusercontent.com/eduard-romaniuk/minesweeper-hide-footer-chrome-extension/main/readme.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Extension for hiding minesweeperonline.com footer"
+    },
+    {
+      "repository": "dhrumilshukla258/MinesweeperSolver",
+      "readme_url": "https://raw.githubusercontent.com/dhrumilshukla258/MinesweeperSolver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Beat MinesweeperOnline.com using AI"
+    },
+    {
+      "repository": "dhedegaard/minesweeperonline-solver",
+      "readme_url": "https://raw.githubusercontent.com/dhedegaard/minesweeperonline-solver/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Solver in puppeteer for minesweeperonline.com"
+    },
+    {
+      "repository": "BenHellinga/Minesweeper-Bot",
+      "readme_url": "https://raw.githubusercontent.com/BenHellinga/Minesweeper-Bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Simple auto Minesweeper Bot for minesweeperonline.com"
+    },
+    {
+      "repository": "aidanbabo/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/aidanbabo/minesweeper-bot/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "A webdriver-automated minesweeper solver for https://minesweeperonline.com"
+    },
+    {
+      "repository": "BrianJConway/minesweep",
+      "readme_url": "https://raw.githubusercontent.com/BrianJConway/minesweep/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Python script to play http://minesweeperonline.com/"
+    },
+    {
+      "repository": "whitetxt/msonline-bot",
+      "readme_url": "https://raw.githubusercontent.com/whitetxt/msonline-bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A simple minesweeper bot for minesweeperonline.com"
+    },
+    {
+      "repository": "shisameer/auto_minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/shisameer/auto_minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Beating the existing record in Minesweeper game (https://minesweeperonline.com/)"
+    },
+    {
+      "repository": "IanC114/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/IanC114/minesweeper-bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A bot that solves minesweeper on https://minesweeperonline.com/ "
+    },
+    {
+      "repository": "goldfingers314/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/goldfingers314/minesweeper/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "code for my record on https://minesweeperonline.com/"
+    },
+    {
+      "repository": "DKurilo/minesweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/DKurilo/minesweeper-solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Funny app that solves http://minesweeperonline.com/ with protractor"
+    },
+    {
+      "repository": "therealbenpai/minesweeper_builder",
+      "readme_url": "https://raw.githubusercontent.com/therealbenpai/minesweeper_builder/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A minesweeper map maker. Works with https://minesweeperonline.com"
+    },
+    {
+      "repository": "darzgood/minesweeperRobot",
+      "readme_url": "https://raw.githubusercontent.com/darzgood/minesweeperRobot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Continuously plays http://minesweeperonline.com/#beginner until randomly playing a perfect game."
+    },
+    {
+      "repository": "yhoo0007/Minesweeper-Solver",
+      "readme_url": "https://raw.githubusercontent.com/yhoo0007/Minesweeper-Solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Python based minesweeper solver which solves minesweeper games on https://minesweeperonline.com/"
+    },
+    {
+      "repository": "BlackmagicALT/minesweeperonline.com",
+      "readme_url": "https://raw.githubusercontent.com/BlackmagicALT/minesweeperonline.com/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": null
+    },
+    {
+      "repository": "cirquit/mAInsweeper",
+      "readme_url": "https://raw.githubusercontent.com/cirquit/mAInsweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A weekend project to create a  minesweeperonline.com AI in Greasemonkey using ConvnetJS"
+    },
+    {
+      "repository": "gamlinskijoleg/minesweeper-that-plays-itself",
+      "readme_url": "https://raw.githubusercontent.com/gamlinskijoleg/minesweeper-that-plays-itself/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A script that can play minesweeper! tested on https://minesweeperonline.com/#beginner"
+    },
+    {
+      "repository": "jlanesmith/MinesweeperSolver",
+      "readme_url": "https://raw.githubusercontent.com/jlanesmith/MinesweeperSolver/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "This is a Javascript program that can solve Minesweeper (https://minesweeperonline.com/) in less than a second"
+    },
+    {
+      "repository": "JJ-Maupin/MineSweeperPlayer",
+      "readme_url": "https://raw.githubusercontent.com/JJ-Maupin/MineSweeperPlayer/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "A python program which will detect the state of the board on https://minesweeperonline.com/ and play for the user."
+    },
+    {
+      "repository": "alex-m-zhang/minesweeperAI",
+      "readme_url": "https://raw.githubusercontent.com/alex-m-zhang/minesweeperAI/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "Minesweeper bot for http://minesweeperonline.com, attempting to stick top score on the all-time top 10 scores using anti-bot-detection"
+    },
+    {
+      "repository": "BombaKOT/Minesweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/BombaKOT/Minesweeper-solver/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "A repository aimed at automating the game, \"Minesweeper,\" on the site minesweeperonline.com, heavily utilizing the Selenium library for processing of HTML elements"
+    },
+    {
+      "repository": "suryaslash22/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/suryaslash22/minesweeper-bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Python script that attempts to defeat the game of Minesweeper at http://www.minesweeperonline.com"
+    },
+    {
+      "repository": "sujit11me/Minesweeper-Game-Bot",
+      "readme_url": "https://raw.githubusercontent.com/sujit11me/Minesweeper-Game-Bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "This is a Minesweeper Bot, that uses automatic mouse click to play the game. The code only works on https://minesweeperonline.com/ on ad-blocker activated Chrome with a 720p display. Please read README before proceed."
+    },
+    {
+      "repository": "fzlins/WoM-Helper",
+      "readme_url": "https://raw.githubusercontent.com/fzlins/WoM-Helper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A Tampermonkey userscript for minesweeper.online that enhances board configuration display and adds a No-Flag mode."
+    },
+    {
+      "repository": "henhenmao/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/henhenmao/minesweeper-bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "automating google minesweeper in tampermonkey userscript"
+    },
+    {
+      "repository": "VictoriqueMoe/umineko_city_of_books",
+      "readme_url": "https://raw.githubusercontent.com/VictoriqueMoe/umineko_city_of_books/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "MMoizSiddiqui/Minesweeper-Ai-Ml",
+      "readme_url": "https://raw.githubusercontent.com/MMoizSiddiqui/Minesweeper-Ai-Ml/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "fancellu/minesweeper_pygame",
+      "readme_url": "https://raw.githubusercontent.com/fancellu/minesweeper_pygame/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "Jithu-SM/minesweeper-browsergame-javascript",
+      "readme_url": "https://raw.githubusercontent.com/Jithu-SM/minesweeper-browsergame-javascript/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "scottcsims/MineSweeperRobot",
+      "readme_url": "https://raw.githubusercontent.com/scottcsims/MineSweeperRobot/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "DragonYang-code/Automatic-minesweeping",
+      "readme_url": "https://raw.githubusercontent.com/DragonYang-code/Automatic-minesweeping/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "Dono7/MinesweeperJS",
+      "readme_url": "https://raw.githubusercontent.com/Dono7/MinesweeperJS/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "sauravxcode/mine-game",
+      "readme_url": "https://raw.githubusercontent.com/sauravxcode/mine-game/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "Fomalhaut-AST/AutoSweeper",
+      "readme_url": "https://raw.githubusercontent.com/Fomalhaut-AST/AutoSweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "CerealBoy/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/CerealBoy/minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "Code-Abbey/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/Code-Abbey/Minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "georgescumihail/Minesweeper-Browser-Game",
+      "readme_url": "https://raw.githubusercontent.com/georgescumihail/Minesweeper-Browser-Game/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "ramailkk/MinesweeperWeb",
+      "readme_url": "https://raw.githubusercontent.com/ramailkk/MinesweeperWeb/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "scriptum/chromine",
+      "readme_url": "https://raw.githubusercontent.com/scriptum/chromine/gh-pages/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "pwong09/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/pwong09/minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "blakecsutton/molesweeper",
+      "readme_url": "https://raw.githubusercontent.com/blakecsutton/molesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "Otgon-Erdene-Otgonsukh/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/Otgon-Erdene-Otgonsukh/Minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "freeopensourcegames/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/freeopensourcegames/minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "MrDaDaDo/Auto-Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/MrDaDaDo/Auto-Minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "neomorrison/MineFlip",
+      "readme_url": "https://raw.githubusercontent.com/neomorrison/MineFlip/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "LeMinhTuanK28/TOOL-MINESWEEPER-MAGIC-NEWTON-v1.0",
+      "readme_url": "https://raw.githubusercontent.com/LeMinhTuanK28/TOOL-MINESWEEPER-MAGIC-NEWTON-v1.0/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "pvananh2805/minesweeper_autopilot",
+      "readme_url": "https://raw.githubusercontent.com/pvananh2805/minesweeper_autopilot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "NebulaBarycenter/MinesweeperRobot",
+      "readme_url": "https://raw.githubusercontent.com/NebulaBarycenter/MinesweeperRobot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "Jason-Siu/minesweeper-online-solver",
+      "readme_url": "https://raw.githubusercontent.com/Jason-Siu/minesweeper-online-solver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "Raymond-Xia/MinesweeperAutomation",
+      "readme_url": "https://raw.githubusercontent.com/Raymond-Xia/MinesweeperAutomation/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": null
+    },
+    {
+      "repository": "basilevs/minefinder",
+      "readme_url": "https://raw.githubusercontent.com/basilevs/minefinder/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": null
+    },
+    {
+      "repository": "Sam-MJ/MinesweeperBot",
+      "readme_url": "https://raw.githubusercontent.com/Sam-MJ/MinesweeperBot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "darthwalsh/MinesweeperHelper",
+      "readme_url": "https://raw.githubusercontent.com/darthwalsh/MinesweeperHelper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "TaillessHawk8/Minesweeper-Automation",
+      "readme_url": "https://raw.githubusercontent.com/TaillessHawk8/Minesweeper-Automation/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": null
+    },
+    {
+      "repository": "ChiragAggarwal199/Minesweeper_automation",
+      "readme_url": "https://raw.githubusercontent.com/ChiragAggarwal199/Minesweeper_automation/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "Seanyevrah/minesweeper-automation",
+      "readme_url": "https://raw.githubusercontent.com/Seanyevrah/minesweeper-automation/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "rkumar2131/MineSweeperAutomation",
+      "readme_url": "https://raw.githubusercontent.com/rkumar2131/MineSweeperAutomation/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "nelg62/minesweeper-automation-with-puppeteer",
+      "readme_url": "https://raw.githubusercontent.com/nelg62/minesweeper-automation-with-puppeteer/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "dnsge/google_minesweeper_solver",
+      "readme_url": "https://raw.githubusercontent.com/dnsge/google_minesweeper_solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "Wiredista/minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/Wiredista/minesweeper-bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "zsoltMeszaros/Adam-minesweeper-solver",
+      "readme_url": "https://raw.githubusercontent.com/zsoltMeszaros/Adam-minesweeper-solver/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "stevenwernercs/MineSweeperBeater",
+      "readme_url": "https://raw.githubusercontent.com/stevenwernercs/MineSweeperBeater/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": null
+    },
+    {
+      "repository": "tario-you/minesweeper_bot",
+      "readme_url": "https://raw.githubusercontent.com/tario-you/minesweeper_bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "Yoshiki1113/minesweeper-auto",
+      "readme_url": "https://raw.githubusercontent.com/Yoshiki1113/minesweeper-auto/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "bnguyen07/Minesweeper-game",
+      "readme_url": "https://raw.githubusercontent.com/bnguyen07/Minesweeper-game/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": null
+    },
+    {
+      "repository": "suryanshyadav2023-tech/MineSweeper_bot",
+      "readme_url": "https://raw.githubusercontent.com/suryanshyadav2023-tech/MineSweeper_bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "supat-roong/auto-minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/supat-roong/auto-minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "bensonnlee/google-minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/bensonnlee/google-minesweeper-bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "JeanCarlosB/cv-minesweeper-bot",
+      "readme_url": "https://raw.githubusercontent.com/JeanCarlosB/cv-minesweeper-bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "SamuelSoNChino/Minesweeper-Bot",
+      "readme_url": "https://raw.githubusercontent.com/SamuelSoNChino/Minesweeper-Bot/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "BhaveshG29/Minimalist-Minesweeper-in-C",
+      "readme_url": "https://raw.githubusercontent.com/BhaveshG29/Minimalist-Minesweeper-in-C/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "kly777/minego",
+      "readme_url": "https://raw.githubusercontent.com/kly777/minego/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "CsCN-CBJ/GoMine",
+      "readme_url": "https://raw.githubusercontent.com/CsCN-CBJ/GoMine/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": null
+    },
+    {
+      "repository": "fyxfengluoyuxiang/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/fyxfengluoyuxiang/minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "kate-x3/Minesweeper-Tile-Counter",
+      "readme_url": "https://raw.githubusercontent.com/kate-x3/Minesweeper-Tile-Counter/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "Mr-Watch/Google-Minesweeper-Scripts",
+      "readme_url": "https://raw.githubusercontent.com/Mr-Watch/Google-Minesweeper-Scripts/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": null
+    },
+    {
+      "repository": "joe1418/Minesweeper-Masterclass",
+      "readme_url": "https://raw.githubusercontent.com/joe1418/Minesweeper-Masterclass/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper Masterclass is a Python app offering standard and custom minesweeper grids. It features safe first-clicks, chording, and a local SQLite database for secure user accounts, stat tracking, and leaderboards to rank the fastest weekly, monthly, and all-time scores."
+    },
+    {
+      "repository": "Enrico164/DailySweep",
+      "readme_url": "https://raw.githubusercontent.com/Enrico164/DailySweep/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "A daily minesweeper website, each player gets the same board and competes to complete it the fastest"
+    },
+    {
+      "repository": "Nubbie16/MineSweeper",
+      "readme_url": "https://raw.githubusercontent.com/Nubbie16/MineSweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "MineSweeper game that stores high scores(fastest completion)"
+    },
+    {
+      "repository": "aatrey56/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/aatrey56/Minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "A full-stack Minesweeper game with 3 difficulty levels with a leaderboard to track the fastest successful times for each level."
+    },
+    {
+      "repository": "th3-Rocha/MineSweeper-C",
+      "readme_url": "https://raw.githubusercontent.com/th3-Rocha/MineSweeper-C/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Explore the classic Mine Sweeper game in C++ with a terminal interface. Choose from multiple difficulty levels, strategically reveal cells, and compete for the fastest completion time. Play online or run it locally with ease!"
+    },
+    {
+      "repository": "daviskeene/CovidMineteen",
+      "readme_url": "https://raw.githubusercontent.com/daviskeene/CovidMineteen/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Minesweeper game inspired by the current global pandemic. Likelihood of mine spawns is increased on areas of a countries map depending on where cases are rising the fastest."
+    },
+    {
+      "repository": "bszapp/Complexweeper_Auto",
+      "readme_url": "https://raw.githubusercontent.com/bszapp/Complexweeper_Auto/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "自动游玩复扫雷"
+    },
+    {
+      "repository": "jtvmj2h6pt-ship-it/saolei111",
+      "readme_url": "https://raw.githubusercontent.com/jtvmj2h6pt-ship-it/saolei111/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "# C++ 控制台扫雷小游戏 ## 项目说明 初学者C++练习项目，仅使用基础二维数组实现，无复杂第三方库。 功能： - 9×9棋盘，一共10个地雷 - 随机布雷、自动计算周边地雷数量 - 空白格子递归自动展开 - 胜负判定  ## 开发环境 Dev-C++ / VS / GCC  ## 运行方式 直接编译运行 .cpp 文件，控制台输入行、列翻开格子。"
+    },
+    {
+      "repository": "fuoins/tapsss-lsposed",
+      "readme_url": "https://raw.githubusercontent.com/fuoins/tapsss-lsposed/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "扫雷联萌 (com.star.minesweeping) 的 LSPosed 增强模块：舒尔特方格倒计时/点击拦截/阶数弹窗模式切换、多设备掉线自动重登"
+    },
+    {
+      "repository": "chen3286822/Minesweeper-AutoPlayer",
+      "readme_url": "https://raw.githubusercontent.com/chen3286822/Minesweeper-AutoPlayer/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "基于屏幕颜色识别和 Windows 消息的经典扫雷自动操作实验。"
+    },
+    {
+      "repository": "19077frb/minesweeper-toolbox",
+      "readme_url": "https://raw.githubusercontent.com/19077frb/minesweeper-toolbox/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "扫雷工具箱：PB/TOP5整理、录像自动上传、金羊杯筛选及成绩计算、CSV合并"
+    },
+    {
+      "repository": "x1shang/complex-sweeper-helper",
+      "readme_url": "https://raw.githubusercontent.com/x1shang/complex-sweeper-helper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "复扫雷 Complexweeper 的 AI 助手：读窗口 → 识别棋盘 → 5 态约束求解 → 概率热力图 / 只自动点\"已证明安全\"的格子"
+    },
+    {
+      "repository": "lutian-z/Auto-puzzle-solving",
+      "readme_url": "https://raw.githubusercontent.com/lutian-z/Auto-puzzle-solving/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "网页解谜游戏的屏幕自动解题工具集：框选棋盘→识别→求解→自动作答提交，覆盖数独、扫雷、高楼、数墙、帐篷、马赛克六种谜题"
+    },
+    {
+      "repository": "whyiug/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/whyiug/minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "轻扫雷：现代蓝晶主题的家庭网页扫雷，四档难度与可选自动连开。"
+    },
+    {
+      "repository": "leitongda/jev-minesweeper-driver",
+      "readme_url": "https://raw.githubusercontent.com/leitongda/jev-minesweeper-driver/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "扫雷自动求解驱动器：读盘面 → 约束传播推理 → 真实鼠标点击，像真人一样玩 minesweeper.cn"
+    },
+    {
+      "repository": "sxinyuhoo/jev-mine-sweeping",
+      "readme_url": "https://raw.githubusercontent.com/sxinyuhoo/jev-mine-sweeping/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "用 TypeSafe Jev（System One）驱动扫雷自动通关：HTML 扫雷页每走一步实时问模型，并把它的选项、概率、代码已证明的事实全部可视化。Play Minesweeper with TypeSafe Jev (System One): an HTML game that asks the model every move and visualises its options, probabilities and the facts the code proved."
+    },
+    {
+      "repository": "TaohongMaxwell/AGENTS-Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/TaohongMaxwell/AGENTS-Minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "用屏幕视觉识别 + 真实鼠标操作，自动通关扫雷（Minesweeper Arbiter）"
+    },
+    {
+      "repository": "ddset-eg/tg_hongbao",
+      "readme_url": "https://raw.githubusercontent.com/ddset-eg/tg_hongbao/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "tg电报tg红包雷,USDT红包扫雷机器人,红包扫雷机器人源码--自助充值、提现 全功能完整版 多语言 全网最全 假人自动抢包 自动发包、设置自动发包金额范围"
+    },
+    {
+      "repository": "ABaLaQiYaShanMaiI/-XingDaLianTie-SaoLei-Python-",
+      "readme_url": "https://raw.githubusercontent.com/ABaLaQiYaShanMaiI/-XingDaLianTie-SaoLei-Python-/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "个人使用向的兴达钢铁经济发展有限公司炼铁保产事业部的月度扫雷统计表自动生成小程序"
+    },
+    {
+      "repository": "cyyyyyyyyytl/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/cyyyyyyyyytl/minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "扫雷游戏 + AI 自动求解器"
+    },
+    {
+      "repository": "yangda611/GUI_SaoLei_Game",
+      "readme_url": "https://raw.githubusercontent.com/yangda611/GUI_SaoLei_Game/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "单个 HTML 文件 实现一个可直接运行的网页小游戏：“扫雷 + 自动求解演示”"
+    },
+    {
+      "repository": "magichear/minesweep",
+      "readme_url": "https://raw.githubusercontent.com/magichear/minesweep/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "一个全栈扫雷游戏，集成智能求解器辅助预测和自动化测试功能。"
+    },
+    {
+      "repository": "summerandone/tg-redpacket",
+      "readme_url": "https://raw.githubusercontent.com/summerandone/tg-redpacket/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Telegram电报tg红包雷,最新电报tg红包雷源码,Telegram红包雷机器人系统,USDT红包扫雷机器人,最新USDT红包扫雷机器人,红包扫雷机器人源码--全功能完整版 可定制功能开发 全网最全 假人自动抢包 最新源码"
+    },
+    {
+      "repository": "Gary06910/A-Minesweeper-game",
+      "readme_url": "https://raw.githubusercontent.com/Gary06910/A-Minesweeper-game/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "有三种不同的难度，使用Qt实现了彩色可点击的窗口界面，并加入了自动扫雷AI"
+    },
+    {
+      "repository": "dr34m-cn/minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/dr34m-cn/minesweeper/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "致力于做一个简单，半自动化的扫雷，能够快速翻开那些不需要思考的"
+    },
+    {
+      "repository": "sdy-310400/Automated-mine-sweeping-",
+      "readme_url": "https://raw.githubusercontent.com/sdy-310400/Automated-mine-sweeping-/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "自动化扫雷程序"
+    },
+    {
+      "repository": "saolei8/tg_hongbao",
+      "readme_url": "https://raw.githubusercontent.com/saolei8/tg_hongbao/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Telegram电报tg红包雷,USDT红包扫雷机器人,红包扫雷机器人源码--自助充值、提现 全功能完整版 多语言 全网最全 假人自动抢包"
+    },
+    {
+      "repository": "Hyizhou1/tg_hongbao",
+      "readme_url": "https://raw.githubusercontent.com/Hyizhou1/tg_hongbao/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Telegram电报tg红包雷,红包扫雷机器人源码--自助充值、提现全功能完整版多语言全网最全假人自动抢包，另外还售TG验群机器人，TG引流机器人，TG算账机器人，TG代摇快三牛牛推机器人等等机器人"
+    },
+    {
+      "repository": "66789x/tg_hongbao",
+      "readme_url": "https://raw.githubusercontent.com/66789x/tg_hongbao/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Telegram电报tg红包雷,USDT红包扫雷机器人,红包扫雷机器人源码--自助充值、提现 全功能完整版 多语言 全网最全 假人自动抢包 https://t.me/usdt123455"
+    },
+    {
+      "repository": "Li-Hua-Yang/Game_MineSweeping",
+      "readme_url": "https://raw.githubusercontent.com/Li-Hua-Yang/Game_MineSweeping/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "C语言学习--简易扫雷小程序。涉及二维数组、自定义函数、函数递归、随机数生成等。使用函数递归实现了空白区域的自动展开。"
+    },
+    {
+      "repository": "demathea/hongbao",
+      "readme_url": "https://raw.githubusercontent.com/demathea/hongbao/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "USDT飞机红包扫雷/自动发包抢包/接龙搭建/哈希游戏/合作"
+    },
+    {
+      "repository": "cyx2015s/AutoSweeperDemo",
+      "readme_url": "https://raw.githubusercontent.com/cyx2015s/AutoSweeperDemo/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "自动扫雷只因"
+    },
+    {
+      "repository": "Maxwells-Ayakashi/Minesweeper",
+      "readme_url": "https://raw.githubusercontent.com/Maxwells-Ayakashi/Minesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "编程随机生成扫雷棋盘并自动求解"
+    },
+    {
+      "repository": "mewiteor/AutoMinesweeper",
+      "readme_url": "https://raw.githubusercontent.com/mewiteor/AutoMinesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "自动扫雷"
+    },
+    {
+      "repository": "AloneCafe/winminesweeper",
+      "readme_url": "https://raw.githubusercontent.com/AloneCafe/winminesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "利用鼠标事件实现的自动扫雷器（内存探测法）"
+    },
+    {
+      "repository": "ZZHbible/Cbutton",
+      "readme_url": "https://raw.githubusercontent.com/ZZHbible/Cbutton/main/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "自动扫雷"
+    },
+    {
+      "repository": "hyper-zlc/mine-sweeping",
+      "readme_url": "https://raw.githubusercontent.com/hyper-zlc/mine-sweeping/main/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "扫雷AI，自动点击脚本，基于tenfsorflow2搭建cnn识别屏幕图像"
+    },
+    {
+      "repository": "dmcbffeng/Mine_Sweeper_AI",
+      "readme_url": "https://raw.githubusercontent.com/dmcbffeng/Mine_Sweeper_AI/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "自动扫雷AI"
+    },
+    {
+      "repository": "darknessgod/littlemeow",
+      "readme_url": "https://raw.githubusercontent.com/darknessgod/littlemeow/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "本项目是基于NoneBot（Python异步QQ机器人框架）开发的扫雷数据查询QQ机器人【小喵】。该项目实现了在扫雷交流QQ群中，接收用户查询数据的指令后，自动在中国扫雷网（www.saolei.net）或者本地查询扫雷相关的数据并回复。由于本人不在QQ群内，一些细节问题无法加以说明，所以编写此使用手册，说明一些细节问题。 Python异步QQ机器人框架官方文档：https://nonebot.cqp.moe PS：本人是代码小白，从未系统学习过python，写出来的代码十分丑陋，时间复杂度高且可读性低，并且项目初期维护更新频繁，因此暂不开源"
+    },
+    {
+      "repository": "Riroaki/Auto-Mine-Sweeper",
+      "readme_url": "https://raw.githubusercontent.com/Riroaki/Auto-Mine-Sweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "简单扫雷游戏+自动扫雷算法"
+    },
+    {
+      "repository": "dfyning/autosaolei",
+      "readme_url": "https://raw.githubusercontent.com/dfyning/autosaolei/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "自动扫雷小程序"
+    },
+    {
+      "repository": "airdamper/autominesweep",
+      "readme_url": "https://raw.githubusercontent.com/airdamper/autominesweep/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "按键精灵自动扫雷（xp版）"
+    },
+    {
+      "repository": "seabluescn/AutoMineSweeper",
+      "readme_url": "https://raw.githubusercontent.com/seabluescn/AutoMineSweeper/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "一个扫雷游戏和一个自动玩扫雷游戏的程序。相关博客访问地址：https://www.cnblogs.com/seabluescn/p/10522627.html"
+    },
+    {
+      "repository": "miiio/MinesweeperHack",
+      "readme_url": "https://raw.githubusercontent.com/miiio/MinesweeperHack/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "Python 通过读内存拿到雷表，模拟鼠标自动扫雷"
+    },
+    {
+      "repository": "MasterXuBoya/Minecraft_AutoMachine",
+      "readme_url": "https://raw.githubusercontent.com/MasterXuBoya/Minecraft_AutoMachine/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "自动化扫雷"
+    },
+    {
+      "repository": "AEPKILL/AutoDemining",
+      "readme_url": "https://raw.githubusercontent.com/AEPKILL/AutoDemining/master/readme.md",
+      "retrieved": true,
+      "error": null,
+      "description": "自动扫雷"
+    },
+    {
+      "repository": "LiuLinXin/MineClearance",
+      "readme_url": "https://raw.githubusercontent.com/LiuLinXin/MineClearance/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "自动扫雷算法"
+    },
+    {
+      "repository": "strange-jiong/winmine",
+      "readme_url": "https://raw.githubusercontent.com/strange-jiong/winmine/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "自动化扫雷工具"
+    },
+    {
+      "repository": "uestcmao/SimpleMinesweeper",
+      "readme_url": "https://raw.githubusercontent.com/uestcmao/SimpleMinesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "随手写的自动扫雷草稿"
+    },
+    {
+      "repository": "xjh1996/mineSweeper",
+      "readme_url": "https://raw.githubusercontent.com/xjh1996/mineSweeper/master/readme.md",
+      "retrieved": false,
+      "error": "HTTP Error 404: Not Found",
+      "description": "自动扫雷程序，命令行式扫雷地图"
+    },
+    {
+      "repository": "epleone/autoMinesweeper",
+      "readme_url": "https://raw.githubusercontent.com/epleone/autoMinesweeper/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "win7 自动扫雷程序"
+    },
+    {
+      "repository": "Vespa314/auto-miming-game",
+      "readme_url": "https://raw.githubusercontent.com/Vespa314/auto-miming-game/master/README.md",
+      "retrieved": true,
+      "error": null,
+      "description": "OPENCV实现自动扫雷"
+    }
+  ],
+  "documents": [
+    {
+      "repository": "Bigerthan/Fast-Minesweeper-Bot-Python-Playwright",
+      "path": "Explanation.md",
+      "url": "https://raw.githubusercontent.com/Bigerthan/Fast-Minesweeper-Bot-Python-Playwright/HEAD/Explanation.md",
+      "retrieved": true,
+      "sha256": "968a55d01259646befa1db1c1a9017f597703c4d728f3eea6e3b98f1943f3f72"
+    },
+    {
+      "repository": "Bigerthan/Fast-Minesweeper-Bot-Python-Playwright",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Bigerthan/Fast-Minesweeper-Bot-Python-Playwright/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "b05992ae236ea18cc35761c9105c8df0eb308302b7c296bab0f9a3a9baa795ff"
+    },
+    {
+      "repository": "Bigerthan/Fast-Minesweeper-Bot-Python-Playwright",
+      "path": "Records_and_Winrates.md",
+      "url": "https://raw.githubusercontent.com/Bigerthan/Fast-Minesweeper-Bot-Python-Playwright/HEAD/Records_and_Winrates.md",
+      "retrieved": true,
+      "sha256": "23f56c792a808fa8bd0df9af9f291954d601b50ee0c812a27e16771c5fe9d07b"
+    },
+    {
+      "repository": "Kruk-m0/MinesweeperSolver",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Kruk-m0/MinesweeperSolver/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "df05b17230b920204fd4a1037ccbc125470b737cdba5cca6b23047a57620385d"
+    },
+    {
+      "repository": "Bernton/SweeperSolver_2",
+      "path": "ROADMAP.md",
+      "url": "https://raw.githubusercontent.com/Bernton/SweeperSolver_2/HEAD/ROADMAP.md",
+      "retrieved": true,
+      "sha256": "7c4368822ce9d116f8dceb30c62950e524e2a1d83dee563991c4052f50d9bfb2"
+    },
+    {
+      "repository": "Bernton/SweeperSolver_2",
+      "path": "bench/RESULTS.md",
+      "url": "https://raw.githubusercontent.com/Bernton/SweeperSolver_2/HEAD/bench/RESULTS.md",
+      "retrieved": true,
+      "sha256": "36a09744af317784242da9c818fac04a4f17f3cf7c65077d55c0cdffd6b10b38"
+    },
+    {
+      "repository": "Bernton/SweeperSolver_2",
+      "path": "readme.md",
+      "url": "https://raw.githubusercontent.com/Bernton/SweeperSolver_2/HEAD/readme.md",
+      "retrieved": true,
+      "sha256": "9d22feb3835041ae0d245c9716edbbc68eb0229596659ff42a7efcb973d3e6ce"
+    },
+    {
+      "repository": "SamuelSoNChino/Minesweeper-Solver",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/SamuelSoNChino/Minesweeper-Solver/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "9ba01b4fa22d36e4a0d2bce1ad563706b1a88c56650e4bf4a73ff2815d0c53a5"
+    },
+    {
+      "repository": "gamescomputersplay/minesweeper-solver",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/gamescomputersplay/minesweeper-solver/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "1fcabef14bf0f691fe53ce3d0229d42bcb064486641ea4cd05d1766e17f4b22f"
+    },
+    {
+      "repository": "EnriqueMoran/google-minesweeper-bot",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/EnriqueMoran/google-minesweeper-bot/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "fe0aee2227126db776e95ac0f52086a41e5b172ad5eeb116ceb6de0092caa0ca"
+    },
+    {
+      "repository": "henhenmao/minesweeper-bot",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/henhenmao/minesweeper-bot/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "48ced51ed257424880d46f79bc76777abf1bb00fe4dc8e28cfc059a52e59300e"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "97a873c33b29c01c97ba37a175d5a99bd09bb39fb05d2a7a749159d497ca491f"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "tests/fixtures/mid_postmortem_expected.txt",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/tests/fixtures/mid_postmortem_expected.txt",
+      "retrieved": true,
+      "sha256": "479967dbb934e6d258ddab460ae646583bb973fd0db3b5d968178f6cbf592a62"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "tests/fixtures/won_board_expected.txt",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/tests/fixtures/won_board_expected.txt",
+      "retrieved": true,
+      "sha256": "8323ff3af938b01da1bf0170042aa9510392b81a1c4209b292a434294c5e5023"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/README.md",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/README.md",
+      "retrieved": true,
+      "sha256": "e77e91955653acdba0750e54aeb49a7ef23440c61c218e07006b1d31b3df1a6b"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-000000-v1-trajectory.md",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-000000-v1-trajectory.md",
+      "retrieved": true,
+      "sha256": "5951d2117c33c63443be9a80fdfbcda6ad5119ca154e608e7cd38122493ef80d"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-212325-v1-sim.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-212325-v1-sim.log",
+      "retrieved": true,
+      "sha256": "80465f92e5b8a38063d41410fa0f867f95652b08c10ecb2a34955672f58376eb"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-212605-v1-e2e-18s.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-212605-v1-e2e-18s.log",
+      "retrieved": true,
+      "sha256": "554a7640ab20b1ed0f8d3656b9fd3cfb96744cfa7b843826db5377e3b44c435f"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-212727-v1-e2e-18s-debug.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-212727-v1-e2e-18s-debug.log",
+      "retrieved": true,
+      "sha256": "2868f40435ef6292a513d9e2c2ad52e2edfee9472f7b7ae5a24439045ca3f546"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-212851-v1-e2e-18s.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-212851-v1-e2e-18s.log",
+      "retrieved": true,
+      "sha256": "8f3c2ac62248b3972bcdaae3b0ed0f6daeed2a3d1aedc90998fe6597fe2c62ce"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-212928-v1-e2e-35s.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-212928-v1-e2e-35s.log",
+      "retrieved": true,
+      "sha256": "6361d30ca0ae7626601950afd8bccdf21c2ed3ca77a4119eebad84162ec94a04"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-213030-v1-e2e-10s.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-213030-v1-e2e-10s.log",
+      "retrieved": true,
+      "sha256": "b1322a008838f627b2b076781c290bdbfb2ab6dd95ab0da149e652ae8023da02"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-213135-v1-sim.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-213135-v1-sim.log",
+      "retrieved": true,
+      "sha256": "c2984e95fbd4b3af16d4cf41c31f2ccd417481a9f93aec84b65fef98d505a018"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-213346-v1-sim.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-213346-v1-sim.log",
+      "retrieved": true,
+      "sha256": "56e86962d6757a68efbf83b693a6f1785d5f55b036ca7aedd04aec57f61497c6"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-213448-v1-sim.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-213448-v1-sim.log",
+      "retrieved": true,
+      "sha256": "2b83549a3f1645878faf70f7b1c1b5e368f5b09b090e977b171f9449333672a7"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-213627-v1-sim.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-213627-v1-sim.log",
+      "retrieved": true,
+      "sha256": "0474ca540656226a851c511a9f622dc964d617db98e64f30f88423a8344d7b69"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-213849-v1-sim.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-213849-v1-sim.log",
+      "retrieved": true,
+      "sha256": "f25e7c3e055825196e2f25bbecd72f3813c5f74c4f3b987f2a1ed58fb02d0b61"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-214017-v1-e2e-18s.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-214017-v1-e2e-18s.log",
+      "retrieved": true,
+      "sha256": "64f79e690c4bfc61493d39198c9d8e0d2cce3603fc56da8858484dc372ca4584"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-214043-v1-e2e-35s.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-214043-v1-e2e-35s.log",
+      "retrieved": true,
+      "sha256": "d90fc5f01d459569f4e56812c263fe2d34ee5fddf6513f3a72c093db1eed6d96"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-214124-v1-e2e-10s.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-214124-v1-e2e-10s.log",
+      "retrieved": true,
+      "sha256": "1ad8e21c6f869e60db6d622d520c25ce253092233958ed95651443699080d064"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-214529-v1-exe-smoke.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-214529-v1-exe-smoke.log",
+      "retrieved": true,
+      "sha256": "a1c53edf9fc5cd56a77d9cf669cb784c03a44612cdf8ced46d4c468ffc8b8710"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-230713-v2-regress-sim.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-230713-v2-regress-sim.log",
+      "retrieved": true,
+      "sha256": "f25e7c3e055825196e2f25bbecd72f3813c5f74c4f3b987f2a1ed58fb02d0b61"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-230833-v2-unit.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-230833-v2-unit.log",
+      "retrieved": true,
+      "sha256": "013b1c7025cc45611cbaf9a87eb29fe3aeca28605f901ca9e553407cca1758ad"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-230841-v2-e2e-240s.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-230841-v2-e2e-240s.log",
+      "retrieved": true,
+      "sha256": "b6ab8fd694e8f970c0474a010c7d5d2496b2a19e738d09d319e792b187b606ec"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-231309-v2-e2e-420s.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-231309-v2-e2e-420s.log",
+      "retrieved": true,
+      "sha256": "f5838e13620fcbb64b488be77322fd4feffb4036d235a30cceb646aa91706307"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-231822-v2-e2e-420s.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-231822-v2-e2e-420s.log",
+      "retrieved": true,
+      "sha256": "23ccc639fb49a0a394928910da4c2ab911d45c37b264804546919eb6de74ee6b"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-232754-v2-regress-e2e18s.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-232754-v2-regress-e2e18s.log",
+      "retrieved": true,
+      "sha256": "2b6a22cb9d05c73845d2b8cc69c9900de34ec0dd083005a9a00cd2cb7b65664d"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260729-234038-v2-exe-smoke.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260729-234038-v2-exe-smoke.log",
+      "retrieved": true,
+      "sha256": "9d796b86b235f4943b3b6f6867b111f3b49b1b00b2d1864c662e2c21af996eac"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-004734-v3-e2e-expert600.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-004734-v3-e2e-expert600.log",
+      "retrieved": true,
+      "sha256": "91719a732436b9bb25765967d0051ba709b1e7a404d8ba91433e1b98f8c1d1f7"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-010332-v3-regress-sim.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-010332-v3-regress-sim.log",
+      "retrieved": true,
+      "sha256": "d1900c05c42213700c8773df447f032b804e13ed469babf9c13dce60235ef665"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-010452-v3-guards.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-010452-v3-guards.log",
+      "retrieved": true,
+      "sha256": "bc1add464ae101fac9b9813e131d006bded3db93a094e8af2397d2a4c41c2f61"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-010651-v3-regress-e2e18s.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-010651-v3-regress-e2e18s.log",
+      "retrieved": true,
+      "sha256": "dc22adb18ddc560f075dc5d49ed76579ba8002db7c5253a2ff63557154d82119"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-010726-v3-e2e-expert600.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-010726-v3-e2e-expert600.log",
+      "retrieved": true,
+      "sha256": "c0a2302950863d49fb8edee1e6ac5e5c97c84f838a109f07d4dcde835c6b7953"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-012929-v3-exe-smoke.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-012929-v3-exe-smoke.log",
+      "retrieved": true,
+      "sha256": "63b87a91e33a2188da5742b3f0c94d556621288a162ab431b6e08c6ec34027aa"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-185351-v4-gui-fuzz.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-185351-v4-gui-fuzz.log",
+      "retrieved": true,
+      "sha256": "6618c5719bc0607967a36907f5cfcccdd94a38e5846ac257faefed5029524090"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-185426-v4-gui-fuzz.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-185426-v4-gui-fuzz.log",
+      "retrieved": true,
+      "sha256": "af7ee4aaf7fe7cf3a2d2ae40f1da2c956d996b985a14fbcb7cb57bd894072217"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-195634-v4-gui-fuzz.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-195634-v4-gui-fuzz.log",
+      "retrieved": true,
+      "sha256": "3009868cc5d3c0288e0b281e930e67edfc58c5ced52cd986841bee3b421368d5"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-200127-v5-expert-fuzz.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-200127-v5-expert-fuzz.log",
+      "retrieved": true,
+      "sha256": "7cd5b68ff3bf992f56603b388603e195766e43d1cac044e92fb9d7110d239f75"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-200634-v5-expert-fuzz.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-200634-v5-expert-fuzz.log",
+      "retrieved": true,
+      "sha256": "00c6a612a4e1beb675c28ab12a0f03d9c3ce717ceb3853b21e0a9b133341067c"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-203830-v5-expert-fuzz.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-203830-v5-expert-fuzz.log",
+      "retrieved": true,
+      "sha256": "2dc93cb977044807fd02fc92e3fcc2f79e161b79d332defe7ce77f310c332d5f"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-204507-v5-expert-fuzz.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-204507-v5-expert-fuzz.log",
+      "retrieved": true,
+      "sha256": "bae3a3ff2c94e02d2770002d1da1c16f9089ba5cfd637329a237f6caaedc46f0"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-205215-v5-expert-fuzz.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-205215-v5-expert-fuzz.log",
+      "retrieved": true,
+      "sha256": "dea9c5768795ce15fda656ad2443f25a06d9234a52ef2abfba9b1b56a689c44d"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/runs/20260730-205340-v4-gui-fuzz.log",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/runs/20260730-205340-v4-gui-fuzz.log",
+      "retrieved": true,
+      "sha256": "133c6c763de25f1d64fb8152a6e67d2f256f61f01e9835d58217048444415359"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/v1/criteria.md",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/v1/criteria.md",
+      "retrieved": true,
+      "sha256": "de52df5dd50a1deca1447da57a3ca58d7e95400c99b5ba57faca27a0e7abc042"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/v2/criteria.md",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/v2/criteria.md",
+      "retrieved": true,
+      "sha256": "84b1812c8cf0a4fb1020acf8f02e4aeb9a3f4b57ea733eeb25aecee5cdab538a"
+    },
+    {
+      "repository": "nsfxdyj/minesweeper-bot",
+      "path": "verifier/v3/criteria.md",
+      "url": "https://raw.githubusercontent.com/nsfxdyj/minesweeper-bot/HEAD/verifier/v3/criteria.md",
+      "retrieved": true,
+      "sha256": "5500ec3d80f669d24d507c08f34af2bfc5a0cb062cb9af8eff857d3c96b03bbc"
+    },
+    {
+      "repository": "Fren2804/Minesweeper-AI",
+      "path": "README.es.md",
+      "url": "https://raw.githubusercontent.com/Fren2804/Minesweeper-AI/HEAD/README.es.md",
+      "retrieved": true,
+      "sha256": "6f0d612981f26de65ffe227f380bd73a47b016e359bbf13a3205d292a85540c6"
+    },
+    {
+      "repository": "Fren2804/Minesweeper-AI",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Fren2804/Minesweeper-AI/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "3dc99722f3f1665fb7cc075d180a1a80862cca4a76c448da2ff380665350f141"
+    },
+    {
+      "repository": "yhoo0007/Minesweeper-Solver",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/yhoo0007/Minesweeper-Solver/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "319dca80647e2f6176441c026b66b10c8068dd9debcdc89b6bec45803bbaed5f"
+    },
+    {
+      "repository": "joeyuh/minebot",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/joeyuh/minebot/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "99307e5780bd0af097b13ab655d85b7aafde75e4777842442764d1da55a3a6c6"
+    },
+    {
+      "repository": "h0rban/minesweeper-online-solver",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/h0rban/minesweeper-online-solver/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "016c12f6b1a13821bc22793d50da8ed3066ebce5e197fdb2ec6b236bdeba37d1"
+    },
+    {
+      "repository": "nubDotDev/Old-Sweepy",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/nubDotDev/Old-Sweepy/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "a9a1ce51b5fb5580faf57c128a912cc59ccbd4f8527cea7ae20c2b74bf4a4036"
+    },
+    {
+      "repository": "whitetxt/msonline-bot",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/whitetxt/msonline-bot/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "7c9d9910ca1036945768114947f55e75f4102da1ddce20eeb6d106a7d2dcb3ab"
+    },
+    {
+      "repository": "DKurilo/minesweeper-solver",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/DKurilo/minesweeper-solver/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "66c7f4fab7eb4103eb7bb2df59957e561003b9009691de24f8d79b983377ba38"
+    },
+    {
+      "repository": "cirquit/mAInsweeper",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/cirquit/mAInsweeper/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "3f3ed745791dc09314ab96c1cc171902d5a1202a2b2a7b5d20799a64e2f09c79"
+    },
+    {
+      "repository": "MrDaDaDo/Auto-Minesweeper",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/MrDaDaDo/Auto-Minesweeper/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "5ff6095fcdb77b9c867d022c2e6c896bbe62220872985aecdfadb39ca81ecfe8"
+    },
+    {
+      "repository": "Jason-Siu/minesweeper-online-solver",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Jason-Siu/minesweeper-online-solver/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "cd00c316e22e2fa3936d8eddc608776947fc505dc49ee10968d44e53bf9f7fac"
+    },
+    {
+      "repository": "nelg62/minesweeper-automation-with-puppeteer",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/nelg62/minesweeper-automation-with-puppeteer/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "c920765e29b51ba7dbaf824e81684fba4255b0d32faac9aaf85d22c91152fe23"
+    },
+    {
+      "repository": "DragonYang-code/Automatic-minesweeping",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/DragonYang-code/Automatic-minesweeping/HEAD/README.md",
+      "retrieved": true,
+      "sha256": "cb2b4a22c12be3a7f8130c90420f55e18c47ac29f6b6b9f47efaff2513fcef2c"
+    }
+  ]
+}
