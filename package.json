@@ -1,0 +1,19 @@
+{
+  "name": "lightning-minesweeper",
+  "version": "3.1.0-3",
+  "private": true,
+  "description": "Fast webpage Minesweeper automation with visible-board reasoning and batched safe moves",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node tests/run.cjs",
+    "test:prepare": "node tools/prepare-browser-fixture.cjs",
+    "test:browser": "node tests/run-browser.cjs",
+    "summarize": "node tools/summarize.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}
