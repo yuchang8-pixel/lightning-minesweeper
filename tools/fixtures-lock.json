@@ -1,0 +1,14 @@
+{
+  "engine.js": {
+    "url": "https://minesweeperonline.com/minesweeper.min.js?v=1795310444",
+    "sha256": "dbac551f08adc6219d5c7152958c66506bef086ebd44f8ff9cad6851a8e05e01"
+  },
+  "jquery.js": {
+    "url": "https://code.jquery.com/jquery-1.8.3.min.js",
+    "sha256": "61c6caebd23921741fb5ffe6603f16634fca9840c2bf56ac8201e9264d6daccf"
+  },
+  "style.css": {
+    "url": "https://minesweeperonline.com/minesweeper.min.css?v=1795310444",
+    "sha256": "76e1cb3ffc829d80b98879e7231ebcc60b16c054149df475693d5b9e17bc1940"
+  }
+}
