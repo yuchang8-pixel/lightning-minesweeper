@@ -1,0 +1,3 @@
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');const root=path.resolve(__dirname,'..');let count=0;
+function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){if(e.name.startsWith('.')||e.name==='node_modules')continue;const p=path.join(dir,e.name);if(e.isDirectory())walk(p);else if(p.endsWith('.md'))for(const m of fs.readFileSync(p,'utf8').matchAll(/!?\[[^\]]*\]\(([^)]+)\)/g)){const href=m[1].trim().split(/\s+"/)[0];if(/^(https?:|mailto:|#)/.test(href))continue;const target=decodeURIComponent(href.split('#')[0]);assert.ok(fs.existsSync(path.resolve(path.dirname(p),target)),`Broken link in ${path.relative(root,p)}: ${href}`);count++}}}
+walk(root);console.log(`PASS: ${count} local Markdown links`);

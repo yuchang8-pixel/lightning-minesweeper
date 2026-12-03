@@ -1,0 +1,2 @@
+const path=require('node:path'),{spawnSync}=require('node:child_process');const root=path.resolve(__dirname,'..');
+for(const args of [['tests/source-integrity.cjs'],['tests/data.cjs'],['tests/links.cjs'],...['test-fast.cjs','test-regression.cjs','test-reader.cjs'].map(x=>['tests/legacy/'+x,'legacy/3.1.0/minesweeper-cn-helper.fast.user.js'])]){const r=spawnSync(process.execPath,args,{cwd:root,stdio:'inherit'});if(r.status!==0)process.exit(r.status||1)}
