@@ -1,0 +1,296 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/style.css"></head><body>
+<input id="beginner" type="radio" name="field"><input id="intermediate" type="radio" name="field"><input id="expert" type="radio" name="field"><input id="custom" type="radio" name="field" checked>
+<input id="custom_mines" value="10"><input id="marks" type="checkbox"><div id="game-container" class="z100"><div id="game"></div></div>
+<script src="/jquery.js"></script><script src="/engine.js"></script><script>
+window.opts={gameTypeId:0,numRows:9,numCols:9,numMines:10,zoom:1};
+window.game=new Minesweeper([],()=>opts,o=>Object.assign(opts,o));game.newGame();
+window.GM_getValue=(key,fallback)=>window.saved?.[key]??fallback;window.GM_setValue=(key,val)=>{(window.saved??={})[key]=val};
+window.loadFixture=({width,height,mines,revealed=[],flags=[],questions=[],marks=false,zoom=1})=>{
+ opts={gameTypeId:0,numRows:height,numCols:width,numMines:mines.length,zoom};
+ document.getElementById('marks').checked=marks;document.getElementById('custom_mines').value=mines.length;
+ const ms=new Set(mines), rs=new Set(revealed), fs=new Set(flags), qs=new Set(questions);const grid=[];
+ for(let y=0;y<=height+1;y++){grid[y]=[];for(let x=0;x<=width+1;x++){
+ let i=(y-1)*width+x-1,n=0; for(let yy=Math.max(1,y-1);yy<=Math.min(height,y+1);yy++)for(let xx=Math.max(1,x-1);xx<=Math.min(width,x+1);xx++)if(ms.has((yy-1)*width+xx-1))n++;
+ const inside=y>=1&&y<=height&&x>=1&&x<=width;grid[y][x]=[inside&&ms.has(i)?n-10:n,inside&&rs.has(i)?1:0,inside&&fs.has(i)?1:0,inside&&qs.has(i)?1:0];
+ }}
+ game.import_(btoa(JSON.stringify({version:1,gameTypeId:0,numRows:height,numCols:width,numMines:mines.length,gridObj:grid,time:revealed.length?1:0})));
+ game.resize(zoom); window.fixture={width,height,mines};window.audit=[];
+};
+  function solve(cells, width, height) {
+    const clues = [];
+    const found = new Map();
+    // 玩家插的旗也当作未知格，避免误旗导致错误提示。
+    cells.forEach((value, index) => {
+      if (value < 0) return;
+      const x = index % width;
+      const y = Math.floor(index / width);
+      const neighbors = [];
+      for (let yy = Math.max(0, y - 1); yy <= Math.min(height - 1, y + 1); yy++) {
+        for (let xx = Math.max(0, x - 1); xx <= Math.min(width - 1, x + 1); xx++) {
+          const cell = yy * width + xx;
+          if (cells[cell] < 0) neighbors.push(cell);
+        }
+      }
+      clues.push([neighbors, value]);
+    });
+
+    let conflict = false;
+    function add(items, mines) {
+      if (mines < 0 || mines > items.length) conflict = true;
+      else if (mines === 0 || mines === items.length) {
+        const value = mines === 0 ? 0 : 1;
+        for (const cell of items) {
+          if (found.has(cell) && found.get(cell) !== value) conflict = true;
+          found.set(cell, value);
+        }
+      }
+    }
+
+    for (let round = 0; round < 30 && !conflict; round++) {
+      const before = found.size;
+      const known = new Map(found);
+      const groups = [];
+      const byCell = new Map();
+      for (const [neighbors, value] of clues) {
+        const items = neighbors.filter(cell => !known.has(cell));
+        const mines = neighbors.reduce((left, cell) => left - (known.get(cell) ?? 0), value);
+        add(items, mines);
+        if (!items.length || mines < 0 || mines > items.length) continue;
+        const group = { items, mines };
+        groups.push(group);
+        for (const cell of items) {
+          if (!byCell.has(cell)) byCell.set(cell, []);
+          byCell.get(cell).push(group);
+        }
+      }
+      for (const small of groups) {
+        for (const big of byCell.get(small.items[0])) {
+          if (small === big || small.items.length > big.items.length) continue;
+          if (!small.items.every(cell => big.items.includes(cell))) continue;
+          add(big.items.filter(cell => !small.items.includes(cell)), big.mines - small.mines);
+        }
+      }
+      if (found.size === before) break;
+    }
+    if (conflict) throw new Error('盘面数字互相矛盾，已停止提示。');
+    return found;
+  }
+
+  // Count visible-board-compatible layouts by component and total mine count.
+  // Flags are unknown cells, not trusted facts. No hidden game state is read.
+  function estimateRisks(cells, width, height, totalMines, known, options = {}) {
+    const risks = new Map(known);
+    const unknown = [];
+    for (let cell = 0; cell < cells.length; cell++) {
+      if (cells[cell] < 0 && !known.has(cell)) unknown.push(cell);
+    }
+    const remaining = totalMines - [...known.values()].reduce((a, b) => a + b, 0);
+    if (!Number.isInteger(remaining) || remaining < 0 || remaining > unknown.length) {
+      throw new Error('剩余雷数与可见棋盘不一致，已停止概率猜测。');
+    }
+    const constraints = [];
+    const byCell = new Map();
+    const unique = new Map();
+    cells.forEach((value, cell) => {
+      if (value < 0) return;
+      const items = [];
+      let need = value;
+      const x = cell % width, y = Math.floor(cell / width);
+      for (let yy = Math.max(0, y - 1); yy <= Math.min(height - 1, y + 1); yy++) {
+        for (let xx = Math.max(0, x - 1); xx <= Math.min(width - 1, x + 1); xx++) {
+          const neighbor = yy * width + xx;
+          if (cells[neighbor] >= 0) continue;
+          if (known.has(neighbor)) need -= known.get(neighbor);
+          else items.push(neighbor);
+        }
+      }
+      if (need < 0 || need > items.length) throw new Error('棋盘数字矛盾，无法计算概率。');
+      if (!items.length) return;
+      const key = items.join(',');
+      if (unique.has(key)) {
+        if (unique.get(key) !== need) throw new Error('棋盘数字矛盾，无法计算概率。');
+        return;
+      }
+      unique.set(key, need);
+      const id = constraints.length;
+      constraints.push({ items, need });
+      for (const item of items) {
+        if (!byCell.has(item)) byCell.set(item, []);
+        byCell.get(item).push(id);
+      }
+    });
+    if (!unknown.length) return { risks, approximate: false };
+    if (remaining === 0 || remaining === unknown.length) {
+      const forced = remaining === 0 ? 0 : 1;
+      if (constraints.some(group => group.need !== forced * group.items.length)) {
+        throw new Error('剩余雷数与数字不一致，已停止概率猜测。');
+      }
+      unknown.forEach(cell => risks.set(cell, forced));
+      return { risks, approximate: false };
+    }
+    const components = [];
+    const seen = new Set();
+    for (const cell of byCell.keys()) {
+      if (seen.has(cell)) continue;
+      const items = [cell], ids = new Set();
+      seen.add(cell);
+      for (let i = 0; i < items.length; i++) {
+        for (const id of byCell.get(items[i])) {
+          if (ids.has(id)) continue;
+          ids.add(id);
+          for (const neighbor of constraints[id].items) {
+            if (!seen.has(neighbor)) { seen.add(neighbor); items.push(neighbor); }
+          }
+        }
+      }
+      items.sort((a, b) => byCell.get(b).length - byCell.get(a).length || a - b);
+      components.push({ items, ids: [...ids] });
+    }
+    const free = unknown.filter(cell => !byCell.has(cell));
+    const neg = -Infinity;
+    const addLog = (a, b) => a === neg ? b : b === neg ? a
+      : Math.max(a, b) + Math.log1p(Math.exp(-Math.abs(a - b)));
+    const add = (row, count, weight) => { row[count] = addLog(row[count] ?? neg, weight); };
+    let approximate = false;
+    const random = options.random ?? Math.random;
+    const limit = options.nodeLimit ?? 120000;
+    const exactMs = options.exactMs ?? 100;
+    const sampleMs = options.sampleMs ?? 150;
+    const maxAttempts = options.sampleAttempts ?? 3000;
+    const maxMines = remaining;
+    const tables = components.map(component => {
+      const { items, ids } = component;
+      const localIds = new Map(ids.map((id, i) => [id, i]));
+      const links = items.map(cell => byCell.get(cell).map(id => localIds.get(id)));
+      const initialNeed = ids.map(id => constraints[id].need);
+      const initialLeft = ids.map(id => constraints[id].items.length);
+      let need = initialNeed.slice(), left = initialLeft.slice();
+      const values = new Uint8Array(items.length);
+      let all = [], mines = items.map(() => []), safes = items.map(() => []);
+      let solutions = 0;
+      function record(count, weight) {
+        solutions++;
+        add(all, count, weight);
+        values.forEach((value, i) => add(value ? mines[i] : safes[i], count, weight));
+      }
+      function allowed(index, value) {
+        return links[index].every(id => need[id] - value >= 0 && need[id] - value <= left[id] - 1);
+      }
+      function assign(index, value, sign) {
+        for (const id of links[index]) { need[id] -= value * sign; left[id] -= sign; }
+      }
+      let nodes = 0;
+      const until = Date.now() + exactMs;
+      const tooLarge = {};
+      function search(index, count) {
+        if (++nodes > limit || (nodes % 256 === 0 && Date.now() > until)) throw tooLarge;
+        if (count > maxMines || count + items.length - index < Math.max(0, remaining - (unknown.length - items.length))) return;
+        if (index === items.length) { record(count, 0); return; }
+        for (let value = 0; value <= 1; value++) {
+          if (!allowed(index, value)) continue;
+          values[index] = value; assign(index, value, 1);
+          search(index + 1, count + value);
+          assign(index, value, -1);
+        }
+      }
+      try { search(0, 0); }
+      catch (error) {
+        if (error !== tooLarge) throw error;
+        // Discard truncated DFS counts. Sequential importance sampling weights
+        // each successful layout by the inverse probability of drawing it.
+        approximate = true;
+        all = []; mines = items.map(() => []); safes = items.map(() => []); solutions = 0;
+        const deadline = Date.now() + sampleMs;
+        for (let attempt = 0; attempt < maxAttempts && (attempt === 0 || Date.now() < deadline); attempt++) {
+          need = initialNeed.slice(); left = initialLeft.slice();
+          let count = 0, weight = 0, valid = true;
+          for (let i = 0; i < items.length; i++) {
+            const choices = [0, 1].filter(value => count + value <= maxMines && allowed(i, value));
+            if (!choices.length) { valid = false; break; }
+            const value = choices[Math.floor(random() * choices.length)];
+            weight += Math.log(choices.length);
+            values[i] = value; count += value; assign(i, value, 1);
+          }
+          if (valid) record(count, weight);
+        }
+      }
+      if (!solutions) throw new Error('概率分析未找到有效布局，请手动选择后继续。');
+      return { items, all, mines, safes };
+    });
+    function convolve(a, b) {
+      const result = [];
+      for (let i = 0; i < a.length; i++) {
+        if (a[i] === undefined) continue;
+        for (let j = 0; j < b.length && i + j <= remaining; j++) {
+          if (b[j] !== undefined) add(result, i + j, a[i] + b[j]);
+        }
+      }
+      return result;
+    }
+    function chooseRow(n) {
+      const result = [0];
+      for (let k = 1; k <= Math.min(n, remaining); k++) result[k] = result[k - 1] + Math.log(n - k + 1) - Math.log(k);
+      return result;
+    }
+    const prefix = [[0]], suffix = [];
+    tables.forEach((table, i) => prefix.push(convolve(prefix[i], table.all)));
+    suffix[tables.length] = chooseRow(free.length);
+    for (let i = tables.length - 1; i >= 0; i--) suffix[i] = convolve(tables[i].all, suffix[i + 1]);
+    const denominator = convolve(prefix[tables.length], suffix[tables.length])[remaining];
+    if (!Number.isFinite(denominator)) throw new Error('概率布局与整盘雷数不匹配，请手动选择后继续。');
+    function marginal(row, outside) {
+      let result = neg;
+      for (let k = 0; k < row.length; k++) {
+        if (row[k] !== undefined && outside[remaining - k] !== undefined) result = addLog(result, row[k] + outside[remaining - k]);
+      }
+      return result;
+    }
+    function probability(mineWeight, safeWeight) {
+      if (!approximate && mineWeight === neg) return 0;
+      if (!approximate && safeWeight === neg) return 1;
+      const p = Math.exp(mineWeight - addLog(mineWeight, safeWeight));
+      // A missing sampled outcome is not proof of certainty.
+      return Math.min(1 - (approximate ? 1e-6 : Number.EPSILON), Math.max(approximate ? 1e-6 : Number.MIN_VALUE, p));
+    }
+    tables.forEach((table, i) => {
+      const outside = convolve(prefix[i], suffix[i + 1]);
+      table.items.forEach((cell, j) => risks.set(cell, probability(marginal(table.mines[j], outside), marginal(table.safes[j], outside))));
+    });
+    if (free.length) {
+      const smaller = chooseRow(free.length - 1);
+      const mineRow = [, ...smaller];
+      const outside = prefix[tables.length];
+      const p = probability(marginal(mineRow, outside), marginal(smaller, outside));
+      free.forEach(cell => risks.set(cell, p));
+    }
+    return { risks, approximate };
+  }
+
+  function lowestRisk(cells, analysis) {
+    let choice;
+    for (const [cell, risk] of analysis.risks) {
+      if (cells[cell] >= 0 || risk >= 1) continue;
+      if (!choice || risk < choice.risk || (risk === choice.risk && cells[cell] === hidden && cells[choice.cell] === flag)) {
+        choice = { cell, risk, approximate: analysis.approximate };
+      }
+    }
+    return choice;
+  }
+
+  function describeRisk(choice) {
+    const percent = choice.risk * 100;
+    const value = choice.risk === 0 ? '0%' : percent < 0.1 ? '<0.1%' : percent > 99.9 ? '>99.9%' : `${percent.toFixed(1)}%`;
+    return `雷概率 ${value}（${choice.approximate ? '抽样估算' : '精确枚举'}）`;
+  }
+
+
+
+window.core={solve,estimateRisks,lowestRisk};
+document.addEventListener('mousedown',event=>{
+ const t=event.target;if(!t.matches('.square')||!window.fixture)return;
+ const {width,height,mines}=fixture;const cells=Array.from({length:width*height},(_,i)=>{let c=document.getElementById((Math.floor(i/width)+1)+'_'+(i%width+1)).className;return c==='square bombflagged'?-2:/open[0-8]$/.test(c)?Number(c.slice(-1)):-1});
+ const cell=(Number(t.id.split('_')[0])-1)*width+Number(t.id.split('_')[1])-1;
+ const known=solve(cells,width,height);
+ audit.push({cell,button:event.button,before:cells[cell],proven:known.get(cell),mine:mines.includes(cell),allHidden:cells.every(v=>v<0),time:performance.now()});
+},true);
+</script></body></html>
